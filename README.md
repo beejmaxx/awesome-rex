@@ -172,6 +172,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-thumbs](https://github.com/chaosteil/rex-thumbs) ![Stars](https://img.shields.io/github/stars/chaosteil/rex-thumbs?style=social) - Copies or pastes paths, URLs, and hashes from a pane using letter hints.
 - [RexJump for VibeIsland](https://github.com/mvdevries/rexjump-for-vibeisland) ![Stars](https://img.shields.io/github/stars/mvdevries/rexjump-for-vibeisland?style=social) - Jumps from Vibe Island sessions to their exact Rex panes on macOS.
 - [zop](https://github.com/theherk/zop) ![Stars](https://img.shields.io/github/stars/theherk/zop?style=social) - Supplies a Rex project picker with repositories and directories ranked by zoxide.
+- [rex-extrakto](https://github.com/iloveitaly/rex-extrakto) - Floating fzf extractor for URLs, OSC 8 links, paths, words, and lines, inspired by extrakto.
+- [Rex tab switcher](https://github.com/iloveitaly/dotfiles/blob/master/.config/rex/plugins/tab_switcher.lua) - Floating fzf tab switcher across local and remote hosts with session, directory, and running app.
 
 ## Previews and media
 
@@ -218,6 +220,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ha-rex-server](https://github.com/aranw/ha-rex-server) ![Stars](https://img.shields.io/github/stars/aranw/ha-rex-server?style=social) - Runs a Rex terminal server on a Home Assistant machine.
 - [notirex](https://github.com/omenlog/notirex) ![Stars](https://img.shields.io/github/stars/omenlog/notirex?style=social) - Shows native macOS notifications from Rex custom actions without taking keyboard focus.
 - [tman](https://github.com/kkukshtel/tman) ![Stars](https://img.shields.io/github/stars/kkukshtel/tman?style=social) - Runs tasks from VS Code `tasks.json` files in floating Rex panes.
+- [Rex shell copy plugins](https://github.com/iloveitaly/dotfiles/tree/master/.config/rex/plugins) - Copy the last command and its output, the current multi-line prompt, or the pane directory to the clipboard.
 
 ## Frameworks
 
