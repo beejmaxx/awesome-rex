@@ -94,7 +94,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [pi-rex-btw](https://github.com/maxpaulus43/pi-rex-btw) ![Stars](https://img.shields.io/github/stars/maxpaulus43/pi-rex-btw?style=social) - Opens a floating Pi side chat while keeping the main conversation in its pane.
 - [pi-rex-shell](https://github.com/maxpaulus43/pi-rex-shell) ![Stars](https://img.shields.io/github/stars/maxpaulus43/pi-rex-shell?style=social) - Runs background shell jobs in interactive Rex panes and returns their output to Pi.
 - [rex-tg](https://github.com/arrokh/rex-tg) ![Stars](https://img.shields.io/github/stars/arrokh/rex-tg?style=social) - Connects Telegram topics to Pi, Claude Code, and Codex sessions running in Rex on a Mac.
-- [rex-gascity](https://github.com/docbobo/rex-gascity) ![Stars](https://img.shields.io/github/stars/docbobo/rex-gascity?style=social) - Runs Gas City agents in native Rex panes.
+- [rex-gascity](https://github.com/docbobo/rex-gascity) ![Stars](https://img.shields.io/github/stars/docbobo/rex-gascity?style=social) - Gas City runtime provider that runs its agents as native Rex panes instead of tmux panes.
 - [Agent Letterbox for Rex](https://github.com/SimonMallas/agent-letterbox-rex) ![Stars](https://img.shields.io/github/stars/SimonMallas/agent-letterbox-rex?style=social) - Delivers local messages between coding agents and alerts recipients in their Rex panes.
 - [mic-serve](https://github.com/slevin-7/mic-serve) ![Stars](https://img.shields.io/github/stars/slevin-7/mic-serve?style=social) - Forwards Mac microphone audio over SSH for Claude Code dictation in remote Linux Rex sessions.
 
