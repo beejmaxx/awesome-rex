@@ -67,6 +67,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ColliePWA](https://github.com/AltanS/collie) ![Stars](https://img.shields.io/github/stars/AltanS/collie?style=social) - Self-hosted mobile web app with experimental support for reading and replying to agents in Rex.
 - [Chuchu](https://github.com/jossephus/chuchu) ![Stars](https://img.shields.io/github/stars/jossephus/chuchu?style=social) - Android SSH client with a built-in Rex connection for browsing sessions and opening panes over Tailscale.
 - [rweb](https://github.com/lexlapax/rweb) ![Stars](https://img.shields.io/github/stars/lexlapax/rweb?style=social) - Web client for viewing and controlling Rex sessions from a phone, tablet, or laptop.
+- [Rexorz](https://github.com/Gubarz/rexorz) - Unofficial desktop client for local and remote Rex sessions, and builds for Linux, Windows, and macOS. ([demo](https://github.com/Gubarz/rexorz/blob/main/assets/workspace.png))
 
 ## Coding agents
 
