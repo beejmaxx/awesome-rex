@@ -69,6 +69,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Chuchu](https://github.com/jossephus/chuchu) ![Stars](https://img.shields.io/github/stars/jossephus/chuchu?style=social) - Android SSH client with a built-in Rex connection for browsing sessions and opening panes over Tailscale.
 - [rweb](https://github.com/lexlapax/rweb) ![Stars](https://img.shields.io/github/stars/lexlapax/rweb?style=social) - Web client for viewing and controlling Rex sessions from a phone, tablet, or laptop.
 - [Velo](https://github.com/yhzion/velo-android) ![Stars](https://img.shields.io/github/stars/yhzion/velo-android?style=social) - Android client for interacting with remote Rex terminal panes and opening forwarded localhost links.
+- [Little Arms](https://github.com/ryanrhughes/little-arms) - Unofficial native Linux Wayland client built with Qt 6 Quick, Rust, and libghostty-vt, with Omarchy theme sync.
 
 ## Coding agents
 
