@@ -182,7 +182,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 
 ## Previews and media
 
-- [Rex Markdown for Pi](https://github.com/jal-co/jalco-dotfiles/tree/main/tools/rex-markdown) - Previews Markdown links from Pi beside the originating pane on macOS.
+- [Rex Markdown for Pi](https://github.com/jal-co/dotfiles/tree/main/tools/rex-markdown) - Previews Markdown links from Pi beside the originating pane on macOS.
 - [krd](https://github.com/zzjcool/krd) ![Stars](https://img.shields.io/github/stars/zzjcool/krd?style=social) - Shows and controls a macOS desktop in a Rex pane over SSH with Kitty graphics.
 - [tkmp](https://github.com/tfcace/tkmp) ![Stars](https://img.shields.io/github/stars/tfcace/tkmp?style=social) - Live Markdown and Mermaid previews in a pane through Kitty graphics.
 - [md-viewer](https://github.com/good-banana/rexworks/tree/main/md-viewer) - Renders Markdown in a Rex pane with links, search, and live updates.
