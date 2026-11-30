@@ -54,6 +54,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agents](https://github.com/oliver-kriska/rex-agents) ![Stars](https://img.shields.io/github/stars/oliver-kriska/rex-agents?style=social) - Restores Claude Code and Amp conversations after restarts and saves projects to reopen later.
 - [rex-resurrect](https://github.com/ekristen/rex-resurrect) ![Stars](https://img.shields.io/github/stars/ekristen/rex-resurrect?style=social) - Resumes Claude Code, Codex, and Copilot CLI conversations in their original panes after restarts.
 - [nvim-osc7577](https://github.com/jeffrom/nvim-osc7577) ![Stars](https://img.shields.io/github/stars/jeffrom/nvim-osc7577?style=social) - Lets Rex resume Neovim sessions through OSC 7577.
+- [opencode-osc7577](https://github.com/oriori1703/opencode-osc7577) ![Stars](https://img.shields.io/github/stars/oriori1703/opencode-osc7577?style=social) - Lets Rex restore each pane’s OpenCode session through OSC 7577.
 
 ## Clients
 
@@ -67,6 +68,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ColliePWA](https://github.com/AltanS/collie) ![Stars](https://img.shields.io/github/stars/AltanS/collie?style=social) - Self-hosted mobile web app with experimental support for reading and replying to agents in Rex.
 - [Chuchu](https://github.com/jossephus/chuchu) ![Stars](https://img.shields.io/github/stars/jossephus/chuchu?style=social) - Android SSH client with a built-in Rex connection for browsing sessions and opening panes over Tailscale.
 - [rweb](https://github.com/lexlapax/rweb) ![Stars](https://img.shields.io/github/stars/lexlapax/rweb?style=social) - Web client for viewing and controlling Rex sessions from a phone, tablet, or laptop.
+- [Velo](https://github.com/yhzion/velo-android) ![Stars](https://img.shields.io/github/stars/yhzion/velo-android?style=social) - Android client for interacting with remote Rex terminal panes and opening forwarded localhost links.
 
 ## Coding agents
 
@@ -97,6 +99,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-gascity](https://github.com/docbobo/rex-gascity) ![Stars](https://img.shields.io/github/stars/docbobo/rex-gascity?style=social) - Runs Gas City agents in native Rex panes.
 - [Agent Letterbox for Rex](https://github.com/SimonMallas/agent-letterbox-rex) ![Stars](https://img.shields.io/github/stars/SimonMallas/agent-letterbox-rex?style=social) - Delivers local messages between coding agents and alerts recipients in their Rex panes.
 - [mic-serve](https://github.com/slevin-7/mic-serve) ![Stars](https://img.shields.io/github/stars/slevin-7/mic-serve?style=social) - Forwards Mac microphone audio over SSH for Claude Code dictation in remote Linux Rex sessions.
+- [rex-crew](https://github.com/slevin-7/rex-crew) ![Stars](https://img.shields.io/github/stars/slevin-7/rex-crew?style=social) - Delegates tasks to Claude Code or Codex workers in local or remote Rex panes and collects their reports.
+- [bullpen](https://github.com/jacobabahn/bullpen) ![Stars](https://img.shields.io/github/stars/jacobabahn/bullpen?style=social) - Runs each coding task in its own Rex pane and Git worktree and tracks progress on a live board.
+- [rex-pack](https://github.com/boundsj/rex-pack) ![Stars](https://img.shields.io/github/stars/boundsj/rex-pack?style=social) - Runs coding agents in parallel Rex panes and returns their results to the coordinating agent.
 
 ## Agent dashboards
 
@@ -119,6 +124,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [agyscope](https://github.com/daehyeok/agyscope) ![Stars](https://img.shields.io/github/stars/daehyeok/agyscope?style=social) - Floating panel showing Antigravity (`agy`) subagent trees and live transcripts across hosts. ([demo](https://github.com/daehyeok/agyscope/blob/main/docs/demo.gif))
 - [Creator Micro for AI agents](https://github.com/codwats/creator-micro-agents) ![Stars](https://img.shields.io/github/stars/codwats/creator-micro-agents?style=social) - Displays Rex agent status on a Work Louder Creator Micro v1 and jumps to the agent needing attention.
 - [Plannotator Inbox](https://github.com/backnotprop/plannotator#plannotator-inbox) - Collects agent questions and files for review and lets you jump to the agent’s Rex pane.
+- [Nudge Lamp](https://github.com/yoshimoriryu/nudge-lamp) ![Stars](https://img.shields.io/github/stars/yoshimoriryu/nudge-lamp?style=social) - Menu bar app for macOS that flags Claude Code sessions needing attention and jumps to their Rex tabs.
 
 ## Editors
 
@@ -139,6 +145,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [gvim](https://github.com/tbxark/gvim) ![Stars](https://img.shields.io/github/stars/tbxark/gvim?style=social) - Terminal editor that opens files and reviews diffs in a floating Rex window.
 - [rex-scry](https://github.com/AlbertoBarrago/rex-scry) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-scry?style=social) - Collects diagnostics from command output and opens the selected location in Neovim from the Rex command palette.
 - [rex-types](https://github.com/jocades/rex-types) ![Stars](https://img.shields.io/github/stars/jocades/rex-types?style=social) - Adds Lua language server completions, type information, and hover documentation for the Rex Lua API.
+- [rex-navigator](https://github.com/fdarian/rex-navigator) ![Stars](https://img.shields.io/github/stars/fdarian/rex-navigator?style=social) - Moves focus between Neovim splits and Rex panes with the same keys, including over SSH.
 
 ## Code review
 
@@ -189,6 +196,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [mddog](https://github.com/qu8n/mddog) ![Stars](https://img.shields.io/github/stars/qu8n/mddog?style=social) - Renders Markdown with images, diagrams, and live reload in Rex on macOS.
 - [rexsim](https://github.com/krozniata/rexsim) ![Stars](https://img.shields.io/github/stars/krozniata/rexsim?style=social) - Lets coding agents open iOS simulators and Android emulators in a pane beside them. ([demo](https://github.com/krozniata/rexsim/blob/main/docs/demo.gif))
 - [Peek](https://github.com/terryops/peek) ![Stars](https://img.shields.io/github/stars/terryops/peek?style=social) - Shows agent files in floating macOS preview cards with shortcuts back to the originating Rex pane.
+- [rex-docx](https://github.com/silverlila/rex-docx) ![Stars](https://img.shields.io/github/stars/silverlila/rex-docx?style=social) - Previews Word documents in a Rex pane as a coding agent edits them.
 
 ## Themes and appearance
 
@@ -218,6 +226,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ha-rex-server](https://github.com/aranw/ha-rex-server) ![Stars](https://img.shields.io/github/stars/aranw/ha-rex-server?style=social) - Runs a Rex terminal server on a Home Assistant machine.
 - [notirex](https://github.com/omenlog/notirex) ![Stars](https://img.shields.io/github/stars/omenlog/notirex?style=social) - Shows native macOS notifications from Rex custom actions without taking keyboard focus.
 - [tman](https://github.com/kkukshtel/tman) ![Stars](https://img.shields.io/github/stars/kkukshtel/tman?style=social) - Runs tasks from VS Code `tasks.json` files in floating Rex panes.
+- [jira-rex](https://github.com/snurre/jira-rex) ![Stars](https://img.shields.io/github/stars/snurre/jira-rex?style=social) - Opens Jira boards and backlogs in a floating Rex window for browsing and editing tickets.
 
 ## Frameworks
 
@@ -233,6 +242,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-orbit](https://github.com/benhid/rex-orbit) ![Stars](https://img.shields.io/github/stars/benhid/rex-orbit?style=social) - Your Claude Code agents as pixel bots orbiting a dinosaur. ([demo](https://github.com/benhid/rex-orbit/blob/main/assets/demo-light.png))
 - [pokemon-rex](https://github.com/anthonymq/pokemon-rex) ![Stars](https://img.shields.io/github/stars/anthonymq/pokemon-rex?style=social) - Pokedex sidebar that gives coding agents Pokemon partners and rewards completed tasks with XP.
 - [Buddr](https://github.com/jsyrovy/buddr) ![Stars](https://img.shields.io/github/stars/jsyrovy/buddr?style=social) - Animates a pixel-art desktop pet on macOS to show agent status across local and remote Rex hosts.
+- [rexmate](https://github.com/itzDJ/rexmate) ![Stars](https://img.shields.io/github/stars/itzDJ/rexmate?style=social) - Turns 64 Rex panes into a clickable chessboard for two players.
 
 ## Official resources
 
