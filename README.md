@@ -125,6 +125,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Creator Micro for AI agents](https://github.com/codwats/creator-micro-agents) ![Stars](https://img.shields.io/github/stars/codwats/creator-micro-agents?style=social) - Displays Rex agent status on a Work Louder Creator Micro v1 and jumps to the agent needing attention.
 - [Plannotator Inbox](https://github.com/backnotprop/plannotator#plannotator-inbox) - Collects agent questions and files for review and lets you jump to the agent’s Rex pane.
 - [Nudge Lamp](https://github.com/yoshimoriryu/nudge-lamp) ![Stars](https://img.shields.io/github/stars/yoshimoriryu/nudge-lamp?style=social) - Menu bar app for macOS that flags Claude Code sessions needing attention and jumps to their Rex tabs.
+- [opencode-automations-rex](https://github.com/MarkusZoppelt/opencode-automations-rex) - Dashboard pane and palette actions for scheduled OpenCode automations, with drawn timelines and AI summaries. ([demo](https://github.com/MarkusZoppelt/opencode-automations-rex/blob/main/docs/wide.png))
 
 ## Editors
 
