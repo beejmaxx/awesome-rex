@@ -102,6 +102,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-crew](https://github.com/slevin-7/rex-crew) ![Stars](https://img.shields.io/github/stars/slevin-7/rex-crew?style=social) - Delegates tasks to Claude Code or Codex workers in local or remote Rex panes and collects their reports.
 - [bullpen](https://github.com/jacobabahn/bullpen) ![Stars](https://img.shields.io/github/stars/jacobabahn/bullpen?style=social) - Runs each coding task in its own Rex pane and Git worktree and tracks progress on a live board.
 - [rex-pack](https://github.com/boundsj/rex-pack) ![Stars](https://img.shields.io/github/stars/boundsj/rex-pack?style=social) - Runs coding agents in parallel Rex panes and returns their results to the coordinating agent.
+- [rex-blockyank](https://github.com/xiahuaaaa/rex-blockyank) - Pure-Lua plugin that copies cross-session pane references, verified agent transcript paths, and screen snapshots to the system clipboard.
 
 ## Agent dashboards
 
