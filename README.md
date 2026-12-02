@@ -130,6 +130,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Nudge Lamp](https://github.com/yoshimoriryu/nudge-lamp) ![Stars](https://img.shields.io/github/stars/yoshimoriryu/nudge-lamp?style=social) - Menu bar app for macOS that flags Claude Code sessions needing attention and jumps to their Rex tabs.
 - [rex-agent-status](https://github.com/nchandar/rex-agent-status) ![Stars](https://img.shields.io/github/stars/nchandar/rex-agent-status?style=social) - Shows coding agents’ activity and usage in a Rex pane and lets you jump to each agent’s tab.
 - [board-tui](https://github.com/fatwang2/board-tui) ![Stars](https://img.shields.io/github/stars/fatwang2/board-tui?style=social) - Opens Vercel Board dashboards, live agent activity, and pending decisions from the Rex command palette.
+- [rex-orb](https://github.com/alecharmon/rex-orb) - Pins one Rex session to the sidebar as a live status orb and jumps to it on click or hotkey.
 
 ## Editors
 
