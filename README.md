@@ -55,6 +55,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-resurrect](https://github.com/ekristen/rex-resurrect) ![Stars](https://img.shields.io/github/stars/ekristen/rex-resurrect?style=social) - Resumes Claude Code, Codex, and Copilot CLI conversations in their original panes after restarts.
 - [nvim-osc7577](https://github.com/jeffrom/nvim-osc7577) ![Stars](https://img.shields.io/github/stars/jeffrom/nvim-osc7577?style=social) - Lets Rex resume Neovim sessions through OSC 7577.
 - [opencode-osc7577](https://github.com/oriori1703/opencode-osc7577) ![Stars](https://img.shields.io/github/stars/oriori1703/opencode-osc7577?style=social) - Lets Rex restore each pane’s OpenCode session through OSC 7577.
+- [rxr](https://github.com/iTofu/rxr) ![Stars](https://img.shields.io/github/stars/iTofu/rxr?style=social) - Keeps per-pane command history and prefills agent resume commands in zsh after a Rex server restart.
 
 ## Clients
 
@@ -102,6 +103,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-crew](https://github.com/slevin-7/rex-crew) ![Stars](https://img.shields.io/github/stars/slevin-7/rex-crew?style=social) - Delegates tasks to Claude Code or Codex workers in local or remote Rex panes and collects their reports.
 - [bullpen](https://github.com/jacobabahn/bullpen) ![Stars](https://img.shields.io/github/stars/jacobabahn/bullpen?style=social) - Runs each coding task in its own Rex pane and Git worktree and tracks progress on a live board.
 - [rex-pack](https://github.com/boundsj/rex-pack) ![Stars](https://img.shields.io/github/stars/boundsj/rex-pack?style=social) - Runs coding agents in parallel Rex panes and returns their results to the coordinating agent.
+- [Claude Code session replay](https://github.com/DareDev256/claude-code-session-replay) ![Stars](https://img.shields.io/github/stars/DareDev256/claude-code-session-replay?style=social) - Replays recordings from multiple Rex panes on a synchronized timeline and marks edits to the same file.
+- [Namedrop](https://github.com/ericbust/namedrop/blob/HEAD/docs/rex.md) - Lets agents send requests and replies between named Rex panes using @mentions.
 
 ## Agent dashboards
 
@@ -125,6 +128,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Creator Micro for AI agents](https://github.com/codwats/creator-micro-agents) ![Stars](https://img.shields.io/github/stars/codwats/creator-micro-agents?style=social) - Displays Rex agent status on a Work Louder Creator Micro v1 and jumps to the agent needing attention.
 - [Plannotator Inbox](https://github.com/backnotprop/plannotator#plannotator-inbox) - Collects agent questions and files for review and lets you jump to the agent’s Rex pane.
 - [Nudge Lamp](https://github.com/yoshimoriryu/nudge-lamp) ![Stars](https://img.shields.io/github/stars/yoshimoriryu/nudge-lamp?style=social) - Menu bar app for macOS that flags Claude Code sessions needing attention and jumps to their Rex tabs.
+- [rex-agent-status](https://github.com/nchandar/rex-agent-status) ![Stars](https://img.shields.io/github/stars/nchandar/rex-agent-status?style=social) - Shows coding agents’ activity and usage in a Rex pane and lets you jump to each agent’s tab.
+- [board-tui](https://github.com/fatwang2/board-tui) ![Stars](https://img.shields.io/github/stars/fatwang2/board-tui?style=social) - Opens Vercel Board dashboards, live agent activity, and pending decisions from the Rex command palette.
 
 ## Editors
 
@@ -179,6 +184,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-thumbs](https://github.com/chaosteil/rex-thumbs) ![Stars](https://img.shields.io/github/stars/chaosteil/rex-thumbs?style=social) - Copies or pastes paths, URLs, and hashes from a pane using letter hints.
 - [RexJump for VibeIsland](https://github.com/mvdevries/rexjump-for-vibeisland) ![Stars](https://img.shields.io/github/stars/mvdevries/rexjump-for-vibeisland?style=social) - Jumps from Vibe Island sessions to their exact Rex panes on macOS.
 - [zop](https://github.com/theherk/zop) ![Stars](https://img.shields.io/github/stars/theherk/zop?style=social) - Supplies a Rex project picker with repositories and directories ranked by zoxide.
+- [rex-grapple](https://github.com/PrayagS/rex-grapple) ![Stars](https://img.shields.io/github/stars/PrayagS/rex-grapple?style=social) - Searches text across visible Rex panes and lets you select matches with hints or two-character jumps.
 
 ## Previews and media
 
@@ -236,6 +242,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexui](https://github.com/Akzestia/rexui) ![Stars](https://img.shields.io/github/stars/Akzestia/rexui?style=social) - UI library for Rex with a macOS app and bundled designs.
 - [rexdk](https://github.com/alpha-og/rexdk) ![Stars](https://img.shields.io/github/stars/alpha-og/rexdk?style=social) - Rust SDK with typed bindings and lifecycle management for building Rex clients.
 - [lazy.rex](https://github.com/TaterDoge/lazy.rex) ![Stars](https://img.shields.io/github/stars/TaterDoge/lazy.rex?style=social) - Lazy.nvim-style plugin manager for Rex with declarative specs and self-install on first startup.
+- [ratresume](https://github.com/orhun/ratresume) ![Stars](https://img.shields.io/github/stars/orhun/ratresume?style=social) - Lets Rust programs report their resume commands to Rex using OSC 7577.
 
 ## Fun
 
