@@ -41,6 +41,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [summon](https://github.com/juan294/summon) ![Stars](https://img.shields.io/github/stars/juan294/summon?style=social) - CLI that launches multi-pane project workspaces as Rex sessions, with layout presets.
 - [rex-projects](https://github.com/almonk/rex-projects) ![Stars](https://img.shields.io/github/stars/almonk/rex-projects?style=social) - Opens sessions in projects and existing or new Git worktrees through native pickers.
 - [git-wt](https://github.com/alde/git-wt) ![Stars](https://img.shields.io/github/stars/alde/git-wt?style=social) - Opens Git worktrees in branch tabs grouped into one Rex session per repository.
+- [Worktree Launcher](https://github.com/jeremyhiggs/worktree-launcher) - Creates or opens Git worktrees and launches a shell or coding agent in Rex from the command palette or a desktop panel.
 
 ## Recovery
 
