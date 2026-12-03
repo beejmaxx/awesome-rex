@@ -199,6 +199,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [zop](https://github.com/theherk/zop) ![Stars](https://img.shields.io/github/stars/theherk/zop?style=social) - Supplies a Rex project picker with repositories and directories ranked by zoxide.
 - [rex-grapple](https://github.com/PrayagS/rex-grapple) ![Stars](https://img.shields.io/github/stars/PrayagS/rex-grapple?style=social) - Searches text across visible Rex panes and lets you select matches with hints or two-character jumps.
 - [rex-extrakto](https://github.com/iloveitaly/rex-extrakto) ![Stars](https://img.shields.io/github/stars/iloveitaly/rex-extrakto?style=social) - Floating fzf extractor for URLs, OSC 8 links, paths, words, and lines, inspired by extrakto.
+- [Rex tab switcher](https://github.com/iloveitaly/dotfiles/blob/master/.config/rex/plugins/tab_switcher.lua) - Switches between panes across local and remote hosts using the command palette or an fzf picker.
 
 ## Previews and media
 
@@ -256,6 +257,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexbox](https://github.com/acoyfellow/rexbox) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexbox?style=social) - Linux boxes in Docker or on Cloudflare, with their shells, previews, and VS Code in Rex panes.
 - [rexpresence](https://github.com/Luqueee/rexpresence) ![Stars](https://img.shields.io/github/stars/Luqueee/rexpresence?style=social) - Discord Rich Presence for Rex, with pause and per-group privacy controls.
 - [rex-obsidian](https://github.com/sudovinh/rex-obsidian) ![Stars](https://img.shields.io/github/stars/sudovinh/rex-obsidian?style=social) - Captures notes and tasks into an Obsidian vault and creates, finds, and opens notes from the command palette. ([demo](https://github.com/sudovinh/rex-obsidian/blob/main/assets/demo.gif))
+- [Rex shell copy plugins](https://github.com/iloveitaly/dotfiles/tree/master/.config/rex/plugins) - Copy the last command and its output, the current shell input, or the pane’s working directory to the macOS clipboard.
 
 ## Frameworks
 
