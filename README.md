@@ -182,6 +182,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Annotation](https://github.com/arrokh/rex-annotation) ![Stars](https://img.shields.io/github/stars/arrokh/rex-annotation?style=social) - Annotates agent replies in Neovim and inserts quoted feedback into the original conversation’s draft.
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
+- [rex-annotate](https://github.com/alecharmon/rex-annotate) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
 
 ## Pickers and navigation
 
