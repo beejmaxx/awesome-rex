@@ -42,6 +42,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-projects](https://github.com/almonk/rex-projects) ![Stars](https://img.shields.io/github/stars/almonk/rex-projects?style=social) - Opens sessions in projects and existing or new Git worktrees through native pickers.
 - [git-wt](https://github.com/alde/git-wt) ![Stars](https://img.shields.io/github/stars/alde/git-wt?style=social) - Opens Git worktrees in branch tabs grouped into one Rex session per repository.
 - [Worktree Launcher](https://github.com/jeremyhiggs/worktree-launcher) ![Stars](https://img.shields.io/github/stars/jeremyhiggs/worktree-launcher?style=social) - Creates or opens Git worktrees and launches a shell or coding agent in Rex from the command palette or a desktop panel.
+- [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
 
 ## Recovery
 
@@ -115,6 +116,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ah01](https://github.com/m01n-digital/ah01) ![Stars](https://img.shields.io/github/stars/m01n-digital/ah01?style=social) - Multi-agent conductor (pronounced "ahoy") that runs Claude Code, Codex, and Antigravity in visible panes, with a live board, a mobile PWA, and cross-model review. ([demo](https://ah01.m01n.com/assets/media/ah01-action-demo.mp4))
 - [rex-agent-launcher](https://github.com/ryanjayleyva/rex-agent-launcher) ![Stars](https://img.shields.io/github/stars/ryanjayleyva/rex-agent-launcher?style=social) - Starts any of 21 terminal coding agents with one keypress from a popup or side pane, remembers your last pick, and installs missing ones.
 - [rex-blockyank](https://github.com/xiahuaaaa/rex-blockyank) ![Stars](https://img.shields.io/github/stars/xiahuaaaa/rex-blockyank?style=social) - Pure-Lua plugin that copies cross-session pane references, verified agent transcript paths, and screen snapshots to the system clipboard.
+- [rex-agent-fork](https://github.com/Graffioh/rex-agent-fork) ![Stars](https://img.shields.io/github/stars/Graffioh/rex-agent-fork?style=social) - Forks a coding agent session into a new Rex pane with selected text as the prompt.
 
 ## Agent dashboards
 
@@ -143,6 +145,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-tree](https://github.com/travelingflwr/rex-tree) ![Stars](https://img.shields.io/github/stars/travelingflwr/rex-tree?style=social) - Live file tree in a pane beside Claude Code that lights up the files it reads and edits, with Git status.
 - [opencode-automations-rex](https://github.com/MarkusZoppelt/opencode-automations-rex) ![Stars](https://img.shields.io/github/stars/MarkusZoppelt/opencode-automations-rex?style=social) - Dashboard pane and palette actions for scheduled OpenCode automations, with drawn timelines and AI summaries. ([demo](https://github.com/MarkusZoppelt/opencode-automations-rex/blob/main/docs/wide.png))
 - [rex-orb](https://github.com/alecharmon/rex-orb) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-orb?style=social) - Pins one Rex session to the sidebar as a live status orb and jumps to it on click or hotkey.
+- [Pulse](https://github.com/tommyent/pulse) ![Stars](https://img.shields.io/github/stars/tommyent/pulse?style=social) - Shows agent status across Macs in a floating ring and opens the selected agent’s Rex pane.
+- [attn](https://github.com/samsar/attn) ![Stars](https://img.shields.io/github/stars/samsar/attn?style=social) - Groups agents by status in a terminal dashboard and jumps to their Rex tabs.
 
 ## Editors
 
@@ -177,6 +181,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Annorex](https://github.com/devararishivian/annorex) ![Stars](https://img.shields.io/github/stars/devararishivian/annorex?style=social) - Annotates Claude Code, Pi, and OpenCode replies and files in a Rex pane and sends the notes back.
 - [Rex Annotation](https://github.com/arrokh/rex-annotation) ![Stars](https://img.shields.io/github/stars/arrokh/rex-annotation?style=social) - Annotates agent replies in Neovim and inserts quoted feedback into the original conversation’s draft.
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
+- [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 
 ## Pickers and navigation
 
@@ -258,6 +263,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexpresence](https://github.com/Luqueee/rexpresence) ![Stars](https://img.shields.io/github/stars/Luqueee/rexpresence?style=social) - Discord Rich Presence for Rex, with pause and per-group privacy controls.
 - [rex-obsidian](https://github.com/sudovinh/rex-obsidian) ![Stars](https://img.shields.io/github/stars/sudovinh/rex-obsidian?style=social) - Captures notes and tasks into an Obsidian vault and creates, finds, and opens notes from the command palette. ([demo](https://github.com/sudovinh/rex-obsidian/blob/main/assets/demo.gif))
 - [Rex shell copy plugins](https://github.com/iloveitaly/dotfiles/tree/master/.config/rex/plugins) - Copy the last command and its output, the current shell input, or the pane’s working directory to the macOS clipboard.
+- [rex-presets](https://github.com/nicolaair/rex-presets) ![Stars](https://img.shields.io/github/stars/nicolaair/rex-presets?style=social) - Adds configurable shortcuts to open adjacent tabs, find panes needing attention, and launch agents in Git worktrees.
 
 ## Frameworks
 
