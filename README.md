@@ -226,6 +226,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rextex](https://github.com/shinmohuang/rextex) ![Stars](https://img.shields.io/github/stars/shinmohuang/rextex?style=social) - Draws LaTeX formulas as typeset math in place over their source in a pane. ([demo](https://github.com/shinmohuang/rextex/blob/main/assets/demo.gif))
 - [rdxt](https://github.com/travelingflwr/rex-doc) ![Stars](https://img.shields.io/github/stars/travelingflwr/rex-doc?style=social) - Reads and edits Markdown and Dok files as real text, with links between documents, figures, and Cmd-click to open.
 - [rexweb](https://github.com/acoyfellow/rexweb) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexweb?style=social) - WebKit browser panes beside your terminals that you and coding agents can script from the CLI.
+- [rex-native-sim](https://github.com/aalexlin/rex-native-sim) - Control Xcode simulators in a Rex pane from your Mac, iPhone, or iPad.
 
 ## Themes and appearance
 
