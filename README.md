@@ -182,7 +182,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Annotation](https://github.com/arrokh/rex-annotation) ![Stars](https://img.shields.io/github/stars/arrokh/rex-annotation?style=social) - Annotates agent replies in Neovim and inserts quoted feedback into the original conversation’s draft.
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
-- [rex-annotate](https://github.com/alecharmon/rex-annotate) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
+- [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
 
 ## Pickers and navigation
 
@@ -206,7 +206,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-grapple](https://github.com/PrayagS/rex-grapple) ![Stars](https://img.shields.io/github/stars/PrayagS/rex-grapple?style=social) - Searches text across visible Rex panes and lets you select matches with hints or two-character jumps.
 - [rex-extrakto](https://github.com/iloveitaly/rex-extrakto) ![Stars](https://img.shields.io/github/stars/iloveitaly/rex-extrakto?style=social) - Floating fzf extractor for URLs, OSC 8 links, paths, words, and lines, inspired by extrakto.
 - [Rex tab switcher](https://github.com/iloveitaly/dotfiles/blob/master/.config/rex/plugins/tab_switcher.lua) - Switches between panes across local and remote hosts using the command palette or an fzf picker.
-- [rex-open-in](https://github.com/alexeyco/rex-open-in) - Opens the focused terminal's current directory in an editor selected from Rex's picker.
+- [rex-open-in](https://github.com/alexeyco/rex-open-in) ![Stars](https://img.shields.io/github/stars/alexeyco/rex-open-in?style=social) - Opens the focused terminal's current directory in an editor selected from Rex's picker.
 
 ## Previews and media
 
@@ -228,7 +228,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rextex](https://github.com/shinmohuang/rextex) ![Stars](https://img.shields.io/github/stars/shinmohuang/rextex?style=social) - Draws LaTeX formulas as typeset math in place over their source in a pane. ([demo](https://github.com/shinmohuang/rextex/blob/main/assets/demo.gif))
 - [rdxt](https://github.com/travelingflwr/rex-doc) ![Stars](https://img.shields.io/github/stars/travelingflwr/rex-doc?style=social) - Reads and edits Markdown and Dok files as real text, with links between documents, figures, and Cmd-click to open.
 - [rexweb](https://github.com/acoyfellow/rexweb) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexweb?style=social) - WebKit browser panes beside your terminals that you and coding agents can script from the CLI.
-- [rex-native-sim](https://github.com/aalexlin/rex-native-sim) - Control Xcode simulators in a Rex pane from your Mac, iPhone, or iPad.
+- [rex-native-sim](https://github.com/aalexlin/rex-native-sim) ![Stars](https://img.shields.io/github/stars/aalexlin/rex-native-sim?style=social) - Control Xcode simulators in a Rex pane from your Mac, iPhone, or iPad.
 
 ## Themes and appearance
 
