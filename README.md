@@ -43,6 +43,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [git-wt](https://github.com/alde/git-wt) ![Stars](https://img.shields.io/github/stars/alde/git-wt?style=social) - Opens Git worktrees in branch tabs grouped into one Rex session per repository.
 - [Worktree Launcher](https://github.com/jeremyhiggs/worktree-launcher) ![Stars](https://img.shields.io/github/stars/jeremyhiggs/worktree-launcher?style=social) - Creates or opens Git worktrees and launches a shell or coding agent in Rex from the command palette or a desktop panel.
 - [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
+- [rex-worktrees](https://github.com/hamedhsn/rex-worktrees) ![Stars](https://img.shields.io/github/stars/hamedhsn/rex-worktrees?style=social) herdr style worktrees support with tags support and bulk actions
 
 ## Recovery
 
