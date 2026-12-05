@@ -268,6 +268,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-obsidian](https://github.com/sudovinh/rex-obsidian) ![Stars](https://img.shields.io/github/stars/sudovinh/rex-obsidian?style=social) - Captures notes and tasks into an Obsidian vault and creates, finds, and opens notes from the command palette. ([demo](https://github.com/sudovinh/rex-obsidian/blob/main/assets/demo.gif))
 - [Rex shell copy plugins](https://github.com/iloveitaly/dotfiles/tree/master/.config/rex/plugins) - Copy the last command and its output, the current shell input, or the pane’s working directory to the macOS clipboard.
 - [rex-presets](https://github.com/nicolaair/rex-presets) ![Stars](https://img.shields.io/github/stars/nicolaair/rex-presets?style=social) - Adds configurable shortcuts to open adjacent tabs, find panes needing attention, and launch agents in Git worktrees.
+- [rex-rails](https://github.com/ken3ypa/rex-rails) - Rails workbench with a zero-boot `schema.rb` and `structure.sql` inspector, related RSpec runner, `Gemfile.lock` source opener, and Run Anything launcher.
 
 ## Frameworks
 
