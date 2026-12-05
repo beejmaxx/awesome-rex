@@ -76,6 +76,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Zero](https://github.com/catoncat/rex-zero) ![Stars](https://img.shields.io/github/stars/catoncat/rex-zero?style=social) - Native 30fps client for the M5Stack CardputerZero handheld with libghostty-vt, built-in Tailscale, Rime Pinyin, and voice dictation. ([demo](https://github.com/catoncat/rex-zero/blob/main/store/social-preview.png))
 - [Rexorz](https://github.com/Gubarz/rexorz) ![Stars](https://img.shields.io/github/stars/Gubarz/rexorz?style=social) - Unofficial desktop client for local and remote Rex sessions, and builds for Linux, Windows, and macOS. ([demo](https://github.com/Gubarz/rexorz/blob/main/assets/workspace.png))
 - [Little Arms](https://github.com/ryanrhughes/little-arms) ![Stars](https://img.shields.io/github/stars/ryanrhughes/little-arms?style=social) - Unofficial native Linux Wayland client built with Qt 6 Quick, Rust, and libghostty-vt, with Omarchy theme sync.
+- [TermRover](https://termrover.sh/blog/rex-on-android-and-ios/) - Opens Rex sessions over SSH on iOS and Android, with native panes you can split, resize, and rearrange by touch.
 
 ## Coding agents
 

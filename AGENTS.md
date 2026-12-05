@@ -16,6 +16,10 @@ Read `CONTRIBUTING.md` for entry criteria and the update workflow. Inspect Git s
 - The scripts prepare review candidates; they do not edit the README, publish, push, or post to Discord. Follow the user's requested scope for subsequent changes.
 - When asked to update the list, verify the candidates and add qualifying entries to `README.md`; producing a candidate report alone does not complete the update. Finish the requested commit and push after validation.
 
+## Responding to pull requests
+
+Give each PR author a brief reply when handling their submission. If you added an entry directly, thank them and link to the published entry or commit before closing the PR. If you need a change or decline the submission, briefly explain why.
+
 ## Validation
 
 ```sh
