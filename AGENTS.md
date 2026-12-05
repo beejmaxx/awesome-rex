@@ -18,7 +18,7 @@ Read `CONTRIBUTING.md` for entry criteria and the update workflow. Inspect Git s
 
 ## Responding to pull requests
 
-Give each PR author a brief reply when handling their submission. If you added an entry directly, thank them and link to the published entry or commit before closing the PR. If you need a change or decline the submission, briefly explain why.
+Once a submission is in the published README, a quick “Thanks! Added to [Clients](https://github.com/beejmaxx/awesome-rex#clients).” is enough. Link to the relevant README section. If you need a change or decline a submission, briefly explain why.
 
 ## Validation
 
