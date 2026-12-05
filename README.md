@@ -58,6 +58,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [nvim-osc7577](https://github.com/jeffrom/nvim-osc7577) ![Stars](https://img.shields.io/github/stars/jeffrom/nvim-osc7577?style=social) - Lets Rex resume Neovim sessions through OSC 7577.
 - [opencode-osc7577](https://github.com/oriori1703/opencode-osc7577) ![Stars](https://img.shields.io/github/stars/oriori1703/opencode-osc7577?style=social) - Lets Rex restore each pane’s OpenCode session through OSC 7577.
 - [rxr](https://github.com/iTofu/rxr) ![Stars](https://img.shields.io/github/stars/iTofu/rxr?style=social) - Keeps per-pane command history and prefills agent resume commands in zsh after a Rex server restart.
+- [rex-resume-rules](https://github.com/ken3ypa/rex-resume-rules) - Curated, security-audited Program Resume (`resume.trust`) rule packs and a Command Palette inspector.
 
 ## Clients
 
