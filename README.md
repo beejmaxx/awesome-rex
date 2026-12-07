@@ -43,6 +43,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [git-wt](https://github.com/alde/git-wt) ![Stars](https://img.shields.io/github/stars/alde/git-wt?style=social) - Opens Git worktrees in branch tabs grouped into one Rex session per repository.
 - [Worktree Launcher](https://github.com/jeremyhiggs/worktree-launcher) ![Stars](https://img.shields.io/github/stars/jeremyhiggs/worktree-launcher?style=social) - Creates or opens Git worktrees and launches a shell or coding agent in Rex from the command palette or a desktop panel.
 - [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
+- [rexinator](https://github.com/alpeshvas/rexinator) ![Stars](https://img.shields.io/github/stars/alpeshvas/rexinator?style=social) - Finds a project by name in Raycast and opens its Rex session or starts one.
 
 ## Recovery
 
@@ -77,6 +78,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rexorz](https://github.com/Gubarz/rexorz) ![Stars](https://img.shields.io/github/stars/Gubarz/rexorz?style=social) - Unofficial desktop client for local and remote Rex sessions, and builds for Linux, Windows, and macOS. ([demo](https://github.com/Gubarz/rexorz/blob/main/assets/workspace.png))
 - [Little Arms](https://github.com/ryanrhughes/little-arms) ![Stars](https://img.shields.io/github/stars/ryanrhughes/little-arms?style=social) - Unofficial native Linux Wayland client built with Qt 6 Quick, Rust, and libghostty-vt, with Omarchy theme sync.
 - [TermRover](https://termrover.sh/blog/rex-on-android-and-ios/) - Opens Rex sessions over SSH on iOS and Android, with native panes you can split, resize, and rearrange by touch.
+- [Cornerman](https://github.com/bp-behrooz/cornerman) ![Stars](https://img.shields.io/github/stars/bp-behrooz/cornerman?style=social) - Overlays Rex agent terminals on games in Steam Game Mode and Big Picture Mode.
+- [PuddleJumper](https://github.com/undefinedopcode/puddle-jumper) ![Stars](https://img.shields.io/github/stars/undefinedopcode/puddle-jumper?style=social) - Opens local and remote Rex sessions as tabs and split panes on Linux and macOS.
 
 ## Coding agents
 
@@ -148,6 +151,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-orb](https://github.com/alecharmon/rex-orb) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-orb?style=social) - Pins one Rex session to the sidebar as a live status orb and jumps to it on click or hotkey.
 - [Pulse](https://github.com/tommyent/pulse) ![Stars](https://img.shields.io/github/stars/tommyent/pulse?style=social) - Shows agent status across Macs in a floating ring and opens the selected agent’s Rex pane.
 - [attn](https://github.com/samsar/attn) ![Stars](https://img.shields.io/github/stars/samsar/attn?style=social) - Groups agents by status in a terminal dashboard and jumps to their Rex tabs.
+- [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
 
 ## Editors
 
@@ -230,6 +234,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rdxt](https://github.com/travelingflwr/rex-doc) ![Stars](https://img.shields.io/github/stars/travelingflwr/rex-doc?style=social) - Reads and edits Markdown and Dok files as real text, with links between documents, figures, and Cmd-click to open.
 - [rexweb](https://github.com/acoyfellow/rexweb) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexweb?style=social) - WebKit browser panes beside your terminals that you and coding agents can script from the CLI.
 - [rex-native-sim](https://github.com/aalexlin/rex-native-sim) ![Stars](https://img.shields.io/github/stars/aalexlin/rex-native-sim?style=social) - Control Xcode simulators in a Rex pane from your Mac, iPhone, or iPad.
+- [wldk](https://github.com/lebr0nli/wldk) ![Stars](https://img.shields.io/github/stars/lebr0nli/wldk?style=social) - Displays Wayland apps in a Rex pane with mouse and keyboard input over SSH.
 
 ## Themes and appearance
 
@@ -268,6 +273,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-obsidian](https://github.com/sudovinh/rex-obsidian) ![Stars](https://img.shields.io/github/stars/sudovinh/rex-obsidian?style=social) - Captures notes and tasks into an Obsidian vault and creates, finds, and opens notes from the command palette. ([demo](https://github.com/sudovinh/rex-obsidian/blob/main/assets/demo.gif))
 - [Rex shell copy plugins](https://github.com/iloveitaly/dotfiles/tree/master/.config/rex/plugins) - Copy the last command and its output, the current shell input, or the pane’s working directory to the macOS clipboard.
 - [rex-presets](https://github.com/nicolaair/rex-presets) ![Stars](https://img.shields.io/github/stars/nicolaair/rex-presets?style=social) - Adds configurable shortcuts to open adjacent tabs, find panes needing attention, and launch agents in Git worktrees.
+- [rex-shell-progress](https://github.com/bayoudhi/rex-shell-progress) ![Stars](https://img.shields.io/github/stars/bayoudhi/rex-shell-progress?style=social) - Shows progress and exit status for slow commands on Rex tabs in zsh, bash, and fish.
+- [DualRex](https://github.com/tjsousa/dualrex) ![Stars](https://img.shields.io/github/stars/tjsousa/dualrex?style=social) - Menu bar app for macOS that maps game controller buttons to Rex actions such as switching tabs and splitting panes.
+- [Quote Selection into Prompt](https://github.com/liby/dotfiles/tree/main/dot_config/rex) - Inserts selected terminal text into the current prompt as a Markdown quote.
 
 ## Frameworks
 
