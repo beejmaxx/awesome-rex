@@ -243,6 +243,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexeme](https://github.com/DeepanshuMishraa/rexeme) ![Stars](https://img.shields.io/github/stars/DeepanshuMishraa/rexeme?style=social) - Applies Rex's theme to 52 editors, terminals, and CLI tools on macOS.
 - [rex-statusline](https://github.com/kenbanks-peng/rex-statusline) ![Stars](https://img.shields.io/github/stars/kenbanks-peng/rex-statusline?style=social) - Oh My Posh status line shared by Rex terminal splits.
 - [Catppuccin for Rex](https://github.com/Yahddyyp/rex) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex?style=social) - Provides all four Catppuccin palettes as importable Rex themes.
+- [Gallery Zero](https://github.com/BigCactusLabs/gallery-zero) - Fifty-six color themes after eight painters, with a floating Lua picker and `g0` CLI for per-pane, per-tab, and per-session themes.
 
 ## Workflow utilities
 
