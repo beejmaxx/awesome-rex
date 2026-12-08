@@ -187,6 +187,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
+- [plannotator-rex-browser](https://gist.github.com/iliferov/bd6e55a4ee3c48ad4ac0bd5f8e130f2f) - Opens Plannotator reviews beside your coding agent in a Rex split using terminal-browser.
 
 ## Pickers and navigation
 
