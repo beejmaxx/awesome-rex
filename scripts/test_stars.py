@@ -18,6 +18,7 @@ README = """# List
 - [moved](https://github.com/new/name) - Was renamed. ![Stars](https://img.shields.io/github/stars/old/name?style=social)
 - [lower](https://github.com/owner/lower) - macOS app whose description starts in lowercase.
 - [code](https://github.com/owner/code) ![Stars](https://img.shields.io/github/stars/owner/code?style=social) - `Ctrl-h` moves focus.
+  - [nested](https://github.com/owner/nested) - Builds on the entry above.
 """
 
 
@@ -33,10 +34,11 @@ class StarTests(unittest.TestCase):
         self.assertEqual(lines[7], "- [lower](https://github.com/owner/lower) - macOS app whose description starts in"
                                    f" lowercase. {BADGE.format('owner/lower')}", "lowercase starts keep the badge at the end")
         self.assertEqual(lines[8], f"- [code](https://github.com/owner/code) {BADGE.format('owner/code')} - `Ctrl-h` moves focus.")
+        self.assertEqual(lines[9], f"  - [nested](https://github.com/owner/nested) {BADGE.format('owner/nested')} - Builds on the entry above.")
         self.assertEqual(stars.apply_badges(lines), lines, "reapplying is stable")
 
     def test_only_direct_repository_links_are_counted(self):
-        self.assertEqual(stars.repositories(README.splitlines()), ["new/name", "owner/code", "owner/lower", "owner/one", "owner/two"])
+        self.assertEqual(stars.repositories(README.splitlines()), ["new/name", "owner/code", "owner/lower", "owner/nested", "owner/one", "owner/two"])
 
     def test_format(self):
         self.assertEqual([stars.format_stars(n) for n in (0, 999, 1000, 1049, 1250, 9960, 12400)],
