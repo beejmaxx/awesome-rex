@@ -211,6 +211,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-extrakto](https://github.com/iloveitaly/rex-extrakto) ![Stars](https://img.shields.io/github/stars/iloveitaly/rex-extrakto?style=social) - Floating fzf extractor for URLs, OSC 8 links, paths, words, and lines, inspired by extrakto.
 - [Rex tab switcher](https://github.com/iloveitaly/dotfiles/blob/master/.config/rex/plugins/tab_switcher.lua) - Switches between panes across local and remote hosts using the command palette or an fzf picker.
 - [rex-open-in](https://github.com/alexeyco/rex-open-in) ![Stars](https://img.shields.io/github/stars/alexeyco/rex-open-in?style=social) - Opens the focused terminal's current directory in an editor selected from Rex's picker.
+- [tab_alternate](https://github.com/jspiro/rex-plugins/tree/main/plugins/tab_alternate) - Makes Ctrl+Tab switch between your two most recent tabs, across sessions and in remote sessions.
 
 ## Previews and media
 
