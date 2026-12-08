@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 SKIP = {"Contents", "Contributing", "Official resources"}
-ENTRY = re.compile(r"^- \[([^\]]+)\]\((\S+?)\)")
+ENTRY = re.compile(r"^\s*- \[([^\]]+)\]\((\S+?)\)")
 REPO = re.compile(r"^https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?$")
 spec = importlib.util.spec_from_file_location("stars", ROOT / "scripts/update-stars.py")
 stars = importlib.util.module_from_spec(spec)
