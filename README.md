@@ -24,10 +24,10 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 ## Sessions and workspaces
 
 - [rexkit](https://github.com/snipeship/rexkit) ![Stars](https://img.shields.io/github/stars/snipeship/rexkit?style=social) - Session manager with a file picker and tmux-style keybindings. ([demo](https://github.com/user-attachments/assets/d1d325c4-4cff-4e40-b755-0541d977c1b7))
+- [raycast-rex-sessions](https://github.com/esttorhe/raycast-rex-sessions) ![Stars](https://img.shields.io/github/stars/esttorhe/raycast-rex-sessions?style=social) - Raycast extension for switching sessions, sesh entries, and zoxide directories.
 - [rex-sessionizer](https://github.com/haxybaxy/rex-sessionizer) ![Stars](https://img.shields.io/github/stars/haxybaxy/rex-sessionizer?style=social) - Floating fzf project picker that opens or creates a directory's session.
 - [herdr2rex](https://github.com/tornikegomareli/herdr2rex) ![Stars](https://img.shields.io/github/stars/tornikegomareli/herdr2rex?style=social) - Imports herdr workspaces into Rex, including resumable agent conversations.
 - [rex-sessions by arnold-c](https://github.com/arnold-c/rex-sessions) ![Stars](https://img.shields.io/github/stars/arnold-c/rex-sessions?style=social) - Fuzzy session and project picker with pinned sessions and remote servers.
-- [resh](https://github.com/CruelAddict/resh) ![Stars](https://img.shields.io/github/stars/CruelAddict/resh?style=social) - Native macOS session manager with project discovery and an agent view.
 - [rex-sessions-alfred](https://github.com/LouLouLibs/rex-sessions-alfred) ![Stars](https://img.shields.io/github/stars/LouLouLibs/rex-sessions-alfred?style=social) - Alfred workflow for finding and switching to local and remote Rex tabs.
 - [rexp](https://github.com/itsjustaplant/rexp) ![Stars](https://img.shields.io/github/stars/itsjustaplant/rexp?style=social) - Saves and launches project workspaces defined in YAML.
 - [rex-sessionizer by 0xViva](https://github.com/0xViva/rex-sessionizer) ![Stars](https://img.shields.io/github/stars/0xViva/rex-sessionizer?style=social) - Fzf project switcher that opens sessions and runs configured commands.
@@ -43,8 +43,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
 - [rexinator](https://github.com/alpeshvas/rexinator) ![Stars](https://img.shields.io/github/stars/alpeshvas/rexinator?style=social) - Finds a project by name in Raycast and opens its Rex session or starts one.
 - [sesh](https://github.com/joshmedeski/sesh) - Smart session manager that creates and switches Rex sessions from zoxide directories and configured projects.
-  - [raycast-rex-sessions](https://github.com/esttorhe/raycast-rex-sessions) ![Stars](https://img.shields.io/github/stars/esttorhe/raycast-rex-sessions?style=social) - Raycast extension for switching sessions, sesh entries, and zoxide directories.
   - [sex](https://github.com/rtuszik/sex) ![Stars](https://img.shields.io/github/stars/rtuszik/sex?style=social) - Session picker combining Rex sessions, sesh config, and zoxide directories.
+  - [resh](https://github.com/CruelAddict/resh) ![Stars](https://img.shields.io/github/stars/CruelAddict/resh?style=social) - Native macOS session manager with project discovery and an agent view.
 
 ## Recovery
 
