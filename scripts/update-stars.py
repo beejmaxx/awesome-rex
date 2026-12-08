@@ -31,7 +31,7 @@ import sys
 from pathlib import Path
 
 README = Path(__file__).resolve().parents[1] / "README.md"
-ENTRY = re.compile(r"^(- \[[^\]]+\]\(https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?\))"
+ENTRY = re.compile(r"^(\s*- \[[^\]]+\]\(https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?\))"
                    r"(?: !\[Stars\]\([^)\s]+\))? - (.*)$")
 OLD_TEXT = re.compile(r" \(★ [\d.]+k?\)$")
 END_BADGE = re.compile(r" !\[Stars\]\(https://img\.shields\.io/github/stars/[^)\s]+\)$")
