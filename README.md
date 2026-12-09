@@ -120,6 +120,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agent-launcher](https://github.com/ryanjayleyva/rex-agent-launcher) ![Stars](https://img.shields.io/github/stars/ryanjayleyva/rex-agent-launcher?style=social) - Starts any of 21 terminal coding agents with one keypress from a popup or side pane, remembers your last pick, and installs missing ones.
 - [rex-blockyank](https://github.com/xiahuaaaa/rex-blockyank) ![Stars](https://img.shields.io/github/stars/xiahuaaaa/rex-blockyank?style=social) - Pure-Lua plugin that copies cross-session pane references, verified agent transcript paths, and screen snapshots to the system clipboard.
 - [rex-agent-fork](https://github.com/Graffioh/rex-agent-fork) ![Stars](https://img.shields.io/github/stars/Graffioh/rex-agent-fork?style=social) - Forks a coding agent session into a new Rex pane with selected text as the prompt.
+- [botline](https://github.com/alexeira/botline) - Sends messages from a Rex pane to your Grok Bot agents and shows their replies there, without giving the bot control of your terminal; every exchange is logged to local SQLite.
 
 ## Agent dashboards
 
