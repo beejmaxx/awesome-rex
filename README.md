@@ -187,6 +187,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
+- [ReviewBot](https://github.com/mysticcoders/reviewbot) - Terminal UI for pull request queues that checks a PR out into a worktree and starts a review agent in a new Rex tab.
+- [rex-review](https://github.com/mysticcoders/claude-skills-shared/tree/main/skills/rex-review) - Claude Code skill that opens a Rex split with Codex or Claude as a reviewer and loops review and fixes until no important findings remain.
 
 ## Pickers and navigation
 
