@@ -274,6 +274,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-shell-progress](https://github.com/bayoudhi/rex-shell-progress) ![Stars](https://img.shields.io/github/stars/bayoudhi/rex-shell-progress?style=social) - Shows progress and exit status for slow commands on Rex tabs in zsh, bash, and fish.
 - [DualRex](https://github.com/tjsousa/dualrex) ![Stars](https://img.shields.io/github/stars/tjsousa/dualrex?style=social) - Menu bar app for macOS that maps game controller buttons to Rex actions such as switching tabs and splitting panes.
 - [Quote Selection into Prompt](https://github.com/liby/dotfiles/tree/main/dot_config/rex) - Inserts selected terminal text into the current prompt as a Markdown quote.
+- [twig](https://github.com/qwe638853/twig) - Shows the project's files beside the terminal with Git status and line counts, and opens files, diffs, Markdown, and images in a read-only viewer. ([demo](https://github.com/qwe638853/twig/blob/main/docs/img/demo.gif))
 
 ## Frameworks
 
