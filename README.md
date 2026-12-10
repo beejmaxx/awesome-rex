@@ -172,7 +172,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-scry](https://github.com/AlbertoBarrago/rex-scry) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-scry?style=social) - Collects diagnostics from command output and opens the selected location in Neovim from the Rex command palette.
 - [rex-types](https://github.com/jocades/rex-types) ![Stars](https://img.shields.io/github/stars/jocades/rex-types?style=social) - Adds Lua language server completions, type information, and hover documentation for the Rex Lua API.
 - [rex-navigator](https://github.com/fdarian/rex-navigator) ![Stars](https://img.shields.io/github/stars/fdarian/rex-navigator?style=social) - Moves focus between Neovim splits and Rex panes with the same keys, including over SSH.
-- [Rex Tabs](https://github.com/jasperchan/vscode-rex-tabs) - Unofficial VS Code extension that opens a Rex session's panes as VS Code terminals and lists its tabs in the status bar.
+- [Rex Tabs](https://github.com/jasperchan/vscode-rex-tabs) - Unofficial VS Code extension that opens a Rex session's panes as VS Code terminals and lists its tabs in the status bar. ([demo](https://github.com/jasperchan/vscode-rex-tabs/blob/main/media/demo.gif))
 
 ## Code review
 
