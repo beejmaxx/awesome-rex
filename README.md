@@ -234,6 +234,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexweb](https://github.com/acoyfellow/rexweb) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexweb?style=social) - WebKit browser panes beside your terminals that you and coding agents can script from the CLI.
 - [rex-native-sim](https://github.com/aalexlin/rex-native-sim) ![Stars](https://img.shields.io/github/stars/aalexlin/rex-native-sim?style=social) - Control Xcode simulators in a Rex pane from your Mac, iPhone, or iPad.
 - [wldk](https://github.com/lebr0nli/wldk) ![Stars](https://img.shields.io/github/stars/lebr0nli/wldk?style=social) - Displays Wayland apps in a Rex pane with mouse and keyboard input over SSH.
+- [revyl-rex](https://github.com/RevylAI/revyl-rex) - Revyl cloud iPhones, Android devices and cloud Macs, live and touchable in a Rex pane beside your agent.
 
 ## Themes and appearance
 
