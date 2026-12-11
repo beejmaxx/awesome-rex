@@ -151,6 +151,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Pulse](https://github.com/tommyent/pulse) ![Stars](https://img.shields.io/github/stars/tommyent/pulse?style=social) - Shows agent status across Macs in a floating ring and opens the selected agent’s Rex pane.
 - [attn](https://github.com/samsar/attn) ![Stars](https://img.shields.io/github/stars/samsar/attn?style=social) - Groups agents by status in a terminal dashboard and jumps to their Rex tabs.
 - [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
+- [Rex Lights](https://github.com/rampagege/rex-lights) - Floating light bar, menu bar icon and desktop pet for macOS showing each agent's status, with terminal previews you can answer prompts from. ([demo](https://github.com/rampagege/rex-lights/blob/main/docs/media/bar-en.webp))
 
 ## Editors
 
