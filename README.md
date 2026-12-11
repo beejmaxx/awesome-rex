@@ -44,6 +44,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Worktree Launcher](https://github.com/jeremyhiggs/worktree-launcher) ![Stars](https://img.shields.io/github/stars/jeremyhiggs/worktree-launcher?style=social) - Creates or opens Git worktrees and launches a shell or coding agent in Rex from the command palette or a desktop panel.
 - [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
 - [rexinator](https://github.com/alpeshvas/rexinator) ![Stars](https://img.shields.io/github/stars/alpeshvas/rexinator?style=social) - Finds a project by name in Raycast and opens its Rex session or starts one.
+- [rex-session-picker](https://github.com/raysuliteanu/rex-session-picker) - Picker for local and remote Rex sessions and zoxide directories, with fzf and native palette modes.
 
 ## Recovery
 
