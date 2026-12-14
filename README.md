@@ -80,6 +80,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [TermRover](https://termrover.sh/blog/rex-on-android-and-ios/) - Opens Rex sessions over SSH on iOS and Android, with native panes you can split, resize, and rearrange by touch.
 - [Cornerman](https://github.com/bp-behrooz/cornerman) ![Stars](https://img.shields.io/github/stars/bp-behrooz/cornerman?style=social) - Overlays Rex agent terminals on games in Steam Game Mode and Big Picture Mode.
 - [PuddleJumper](https://github.com/undefinedopcode/puddle-jumper) ![Stars](https://img.shields.io/github/stars/undefinedopcode/puddle-jumper?style=social) - Opens local and remote Rex sessions as tabs and split panes on Linux and macOS.
+- [trex](https://github.com/zo-ll/trex) - Terminal client for Linux: shows every pane of a Rex window, with layouts, copy mode search, and session save.
 
 ## Coding agents
 
