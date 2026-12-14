@@ -82,6 +82,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Cornerman](https://github.com/bp-behrooz/cornerman) ![Stars](https://img.shields.io/github/stars/bp-behrooz/cornerman?style=social) - Overlays Rex agent terminals on games in Steam Game Mode and Big Picture Mode.
 - [PuddleJumper](https://github.com/undefinedopcode/puddle-jumper) ![Stars](https://img.shields.io/github/stars/undefinedopcode/puddle-jumper?style=social) - Opens local and remote Rex sessions as tabs and split panes on Linux and macOS.
 - [Herdr Mobile Relay](https://github.com/0cv/herdr-mobile-relay/blob/HEAD/docs/rex.md) - Mobile web app for managing Rex sessions and replying to agents across machines.
+- [Rex Float](https://github.com/wwydmanski/rex-float) - Floating macOS panel on a hotkey, a fuller replacement for Rex's quick terminal, with sessions, tabs, splits, and remote hosts. ([demo](https://github.com/wwydmanski/rex-float/blob/main/images/rex-float.png))
 
 ## Coding agents
 
