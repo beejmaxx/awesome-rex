@@ -124,6 +124,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agent-fork](https://github.com/Graffioh/rex-agent-fork) ![Stars](https://img.shields.io/github/stars/Graffioh/rex-agent-fork?style=social) - Forks a coding agent session into a new Rex pane with selected text as the prompt.
 - [Effort](https://github.com/connorbell133/Effort) ![Stars](https://img.shields.io/github/stars/connorbell133/Effort?style=social) - Runs Claude Code and Codex in parallel Rex panes with a shared inbox for questions and reports.
 - [rexcraft](https://github.com/prashanth-cn/rexcraft) ![Stars](https://img.shields.io/github/stars/prashanth-cn/rexcraft?style=social) - Adds keyboard shortcuts for launching and switching between agents in splits, floating panes, and tabs.
+- [pi-rex](https://github.com/dimasorik/pi-rex) - Pi extension that runs long commands in a pane below Pi and returns their exit code and output to the agent.
 
 ## Agent dashboards
 
