@@ -48,7 +48,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 
 ## Recovery
 
-- [rexume](https://github.com/Entwining/rexume) ![Stars](https://img.shields.io/github/stars/Entwining/rexume?style=social) - Restores sessions and agent conversations after the Rex server stops.
+- [rexume](https://github.com/Entwining/rexume) ![Stars](https://img.shields.io/github/stars/Entwining/rexume?style=social) - Restores agent conversations and routes worker results back to the agent that asked.
 - [rexurrect](https://github.com/cemcatik/rexurrect) ![Stars](https://img.shields.io/github/stars/cemcatik/rexurrect?style=social) - Saves and recreates sessions after a crash or reboot, like tmux-resurrect.
 - [rex-sessions](https://github.com/AlbertoBarrago/rex-sessions) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-sessions?style=social) - Saves and restores layouts and working directories, with macOS autosave.
 - [rex-agent-archive](https://github.com/unknowntheory/rex-agent-archive) ![Stars](https://img.shields.io/github/stars/unknowntheory/rex-agent-archive?style=social) - Archives Claude Code and Codex conversations when tabs close, to resume later.
