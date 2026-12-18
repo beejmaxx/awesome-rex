@@ -45,6 +45,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-layout](https://github.com/jteer/rex-layout) ![Stars](https://img.shields.io/github/stars/jteer/rex-layout?style=social) - Saves Rex session layouts to files you can version with Git and recreates them on demand.
 - [rexinator](https://github.com/alpeshvas/rexinator) ![Stars](https://img.shields.io/github/stars/alpeshvas/rexinator?style=social) - Finds a project by name in Raycast and opens its Rex session or starts one.
 - [Glade](https://github.com/getglade/glade) ![Stars](https://img.shields.io/github/stars/getglade/glade?style=social) - Self-hosted SSH gateway that runs each Rex session on a separate machine or container.
+- [rex-tidy-sidebar](https://github.com/yuyongyan29-dev/rex-tidy-sidebar) - One-shortcut Lua plugin that groups scattered tabs into project sessions, renames, sorts, and optionally collapses others. ([demo](https://github.com/yuyongyan29-dev/rex-tidy-sidebar/blob/main/docs/demo.gif))
 
 ## Recovery
 
