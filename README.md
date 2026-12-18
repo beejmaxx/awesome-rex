@@ -245,6 +245,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [wldk](https://github.com/lebr0nli/wldk) ![Stars](https://img.shields.io/github/stars/lebr0nli/wldk?style=social) - Displays Wayland apps in a Rex pane with mouse and keyboard input over SSH.
 - [Rexbox by ugurcancaykara](https://github.com/ugurcancaykara/rexbox) ![Stars](https://img.shields.io/github/stars/ugurcancaykara/rexbox?style=social) - Turns local music folders into playlists you can control from Rex on macOS.
 - [Loupe for Rex](https://github.com/tyler-johnson/loupe-for-rex) ![Stars](https://img.shields.io/github/stars/tyler-johnson/loupe-for-rex?style=social) - Previews local and remote files and sends file paths back to a selected Rex pane.
+- [rexmd](https://github.com/jesusoterogomez/rexmd) - Fast, polished Markdown viewer that opens beside your pane on Cmd+click and follows your Rex theme.
 
 ## Themes and appearance
 
