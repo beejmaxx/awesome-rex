@@ -126,6 +126,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexcraft](https://github.com/prashanth-cn/rexcraft) ![Stars](https://img.shields.io/github/stars/prashanth-cn/rexcraft?style=social) - Adds keyboard shortcuts for launching and switching between agents in splits, floating panes, and tabs.
 - [agentbus](https://github.com/stianfro/agentbus) ![Stars](https://img.shields.io/github/stars/stianfro/agentbus?style=social) - Discovers coding agents in Rex panes and wakes idle agents when messages arrive.
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
+- [rex-reload-pi](https://github.com/georgeharker/rex-reload-pi) - Sends `/reload` to every idle Pi agent pane from one command palette action.
 
 ## Agent dashboards
 
@@ -289,6 +290,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [hark](https://github.com/superagents-lab/hark-tui#rex) - Adds Rex command palette actions for live, on-device meeting transcription on macOS.
 - [rex-windows7](https://github.com/blanboom/rex-windows7) ![Stars](https://img.shields.io/github/stars/blanboom/rex-windows7?style=social) - Patches your copy of the Rex Windows preview to run on 64-bit Windows 7 SP1.
 - [Rex Floax](https://github.com/Yahddyyp/rex-floax) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex-floax?style=social) - Toggles a floating shell in each Rex tab and keeps it running while hidden.
+- [rex-client-settings](https://github.com/georgeharker/rex-client-settings) - Saves Rex app settings to a JSON file and restores them on another Mac through the app's own setting actions.
+- [rex-tabby](https://github.com/georgeharker/rex-tabby) - Opens new tabs right after the current one and opens a picked session in a new app window.
 
 ## Frameworks
 
