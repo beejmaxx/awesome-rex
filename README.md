@@ -124,6 +124,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agent-fork](https://github.com/Graffioh/rex-agent-fork) ![Stars](https://img.shields.io/github/stars/Graffioh/rex-agent-fork?style=social) - Forks a coding agent session into a new Rex pane with selected text as the prompt.
 - [Effort](https://github.com/connorbell133/Effort) ![Stars](https://img.shields.io/github/stars/connorbell133/Effort?style=social) - Runs Claude Code and Codex in parallel Rex panes with a shared inbox for questions and reports.
 - [rexcraft](https://github.com/prashanth-cn/rexcraft) ![Stars](https://img.shields.io/github/stars/prashanth-cn/rexcraft?style=social) - Adds keyboard shortcuts for launching and switching between agents in splits, floating panes, and tabs.
+- [agentbus](https://github.com/stianfro/agentbus) ![Stars](https://img.shields.io/github/stars/stianfro/agentbus?style=social) - Discovers coding agents in Rex panes and wakes idle agents when messages arrive.
+- [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
 
 ## Agent dashboards
 
@@ -192,6 +194,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Plannotator TUI](https://github.com/plannotator/plannotator-tui#rex-annotate) - Reviews Git diffs and documents in Rex and sends annotations to a coding agent.
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
+- [stet](https://github.com/majorgreys/stet) ![Stars](https://img.shields.io/github/stars/majorgreys/stet?style=social) - Typesets Markdown in a Rex pane and sends quotes and comments back to the coding agent.
 
 ## Pickers and navigation
 
@@ -285,6 +288,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Quote Selection into Prompt](https://github.com/liby/dotfiles/tree/main/dot_config/rex) - Inserts selected terminal text into the current prompt as a Markdown quote.
 - [hark](https://github.com/superagents-lab/hark-tui#rex) - Adds Rex command palette actions for live, on-device meeting transcription on macOS.
 - [rex-windows7](https://github.com/blanboom/rex-windows7) ![Stars](https://img.shields.io/github/stars/blanboom/rex-windows7?style=social) - Patches your copy of the Rex Windows preview to run on 64-bit Windows 7 SP1.
+- [Rex Floax](https://github.com/Yahddyyp/rex-floax) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex-floax?style=social) - Toggles a floating shell in each Rex tab and keeps it running while hidden.
 
 ## Frameworks
 
@@ -305,6 +309,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Buddr](https://github.com/jsyrovy/buddr) ![Stars](https://img.shields.io/github/stars/jsyrovy/buddr?style=social) - Animates a pixel-art desktop pet on macOS to show agent status across local and remote Rex hosts.
 - [rexmate](https://github.com/itzDJ/rexmate) ![Stars](https://img.shields.io/github/stars/itzDJ/rexmate?style=social) - Turns 64 Rex panes into a clickable chessboard for two players.
 - [rex-pixels](https://github.com/rjayasin/rex-pixels) ![Stars](https://img.shields.io/github/stars/rjayasin/rex-pixels?style=social) - Draws images on macOS using one Rex pane per pixel.
+- [rexsurfer](https://github.com/grahamc/rex-shellway-surfer) ![Stars](https://img.shields.io/github/stars/grahamc/rex-shellway-surfer?style=social) - Opens a self-playing runner game beside a busy Rex pane.
+- [rexcube](https://github.com/rjayasin/rex-cube) ![Stars](https://img.shields.io/github/stars/rjayasin/rex-cube?style=social) - Arranges live Rex terminals on a Rubik's Cube you can turn, scramble, and solve.
 
 ## Official resources
 
