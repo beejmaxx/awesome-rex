@@ -126,6 +126,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexcraft](https://github.com/prashanth-cn/rexcraft) ![Stars](https://img.shields.io/github/stars/prashanth-cn/rexcraft?style=social) - Adds keyboard shortcuts for launching and switching between agents in splits, floating panes, and tabs.
 - [agentbus](https://github.com/stianfro/agentbus) ![Stars](https://img.shields.io/github/stars/stianfro/agentbus?style=social) - Discovers coding agents in Rex panes and wakes idle agents when messages arrive.
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
+- [muse-rex-bridge](https://github.com/cmaguire001/muse-rex-bridge) - Lets Claude list, capture, watch, and send guarded input to Rex sessions over SSH or Tailscale.
 
 ## Agent dashboards
 
