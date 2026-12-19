@@ -129,6 +129,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
 - [agentmemory](https://github.com/rohitg00/agentmemory/tree/main/integrations/rex) - Adds Rex command palette actions to save and search memories shared by coding agents.
 - [rex-approve](https://github.com/rashedInt32/rex-approve) ![Stars](https://img.shields.io/github/stars/rashedInt32/rex-approve?style=social) - Lets you approve or deny Claude Code permission requests from any Rex session on macOS.
+- [muse-rex-bridge](https://github.com/cmaguire001/muse-rex-bridge) - Lets Claude list, capture, watch, and send guarded input to Rex sessions over SSH or Tailscale.
 
 ## Agent dashboards
 
