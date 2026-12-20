@@ -220,6 +220,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex tab switcher](https://github.com/iloveitaly/dotfiles/blob/master/.config/rex/plugins/tab_switcher.lua) - Switches between panes across local and remote hosts using the command palette or an fzf picker.
 - [rex-open-in](https://github.com/alexeyco/rex-open-in) ![Stars](https://img.shields.io/github/stars/alexeyco/rex-open-in?style=social) - Opens the focused terminal's current directory in an editor selected from Rex's picker.
 - [rexjump](https://github.com/victorvf/rexjump) ![Stars](https://img.shields.io/github/stars/victorvf/rexjump?style=social) - Fuzzy session and pane picker with a live preview of the highlighted pane.
+- [rex-ssh](https://github.com/hellolib/rex-ssh) - SSH connection manager with a searchable host panel, managed OpenSSH config, keyring-backed credentials, and one-key connections.
 
 ## Previews and media
 
