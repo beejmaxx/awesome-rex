@@ -289,6 +289,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [DualRex](https://github.com/tjsousa/dualrex) ![Stars](https://img.shields.io/github/stars/tjsousa/dualrex?style=social) - Menu bar app for macOS that maps game controller buttons to Rex actions such as switching tabs and splitting panes.
 - [Quote Selection into Prompt](https://github.com/liby/dotfiles/tree/main/dot_config/rex) - Inserts selected terminal text into the current prompt as a Markdown quote.
 - [hark](https://github.com/superagents-lab/hark-tui#rex) - Adds Rex command palette actions for live, on-device meeting transcription on macOS.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 - [rex-windows7](https://github.com/blanboom/rex-windows7) ![Stars](https://img.shields.io/github/stars/blanboom/rex-windows7?style=social) - Patches your copy of the Rex Windows preview to run on 64-bit Windows 7 SP1.
 - [Rex Floax](https://github.com/Yahddyyp/rex-floax) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex-floax?style=social) - Toggles a floating shell in each Rex tab and keeps it running while hidden.
 - [slack-rex](https://github.com/kvkenyon/slack-rex) ![Stars](https://img.shields.io/github/stars/kvkenyon/slack-rex?style=social) - Shows Slack unread counts in the Rex session bar and lets you reply from any pane.
