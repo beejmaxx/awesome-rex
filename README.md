@@ -82,6 +82,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Cornerman](https://github.com/bp-behrooz/cornerman) ![Stars](https://img.shields.io/github/stars/bp-behrooz/cornerman?style=social) - Overlays Rex agent terminals on games in Steam Game Mode and Big Picture Mode.
 - [PuddleJumper](https://github.com/undefinedopcode/puddle-jumper) ![Stars](https://img.shields.io/github/stars/undefinedopcode/puddle-jumper?style=social) - Opens local and remote Rex sessions as tabs and split panes on Linux and macOS.
 - [Herdr Mobile Relay](https://github.com/0cv/herdr-mobile-relay/blob/HEAD/docs/rex.md) - Mobile web app for managing Rex sessions and replying to agents across machines.
+- [rextile](https://github.com/JRMurr/rextile) ![Stars](https://img.shields.io/github/stars/JRMurr/rextile?style=social) - Tiles Rex panes as Ghostty windows in Hyprland, with one workspace per tab.
 
 ## Coding agents
 
@@ -126,6 +127,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rexcraft](https://github.com/prashanth-cn/rexcraft) ![Stars](https://img.shields.io/github/stars/prashanth-cn/rexcraft?style=social) - Adds keyboard shortcuts for launching and switching between agents in splits, floating panes, and tabs.
 - [agentbus](https://github.com/stianfro/agentbus) ![Stars](https://img.shields.io/github/stars/stianfro/agentbus?style=social) - Discovers coding agents in Rex panes and wakes idle agents when messages arrive.
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
+- [agentmemory](https://github.com/rohitg00/agentmemory/tree/main/integrations/rex) - Adds Rex command palette actions to save and search memories shared by coding agents.
 
 ## Agent dashboards
 
@@ -289,6 +291,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [hark](https://github.com/superagents-lab/hark-tui#rex) - Adds Rex command palette actions for live, on-device meeting transcription on macOS.
 - [rex-windows7](https://github.com/blanboom/rex-windows7) ![Stars](https://img.shields.io/github/stars/blanboom/rex-windows7?style=social) - Patches your copy of the Rex Windows preview to run on 64-bit Windows 7 SP1.
 - [Rex Floax](https://github.com/Yahddyyp/rex-floax) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex-floax?style=social) - Toggles a floating shell in each Rex tab and keeps it running while hidden.
+- [slack-rex](https://github.com/kvkenyon/slack-rex) ![Stars](https://img.shields.io/github/stars/kvkenyon/slack-rex?style=social) - Shows Slack unread counts in the Rex session bar and lets you reply from any pane.
+- [trusted-rex](https://github.com/lorasis-security/trusted-rex) ![Stars](https://img.shields.io/github/stars/lorasis-security/trusted-rex?style=social) - Runs a local Intel TDX quote check on a Linux VM and shows the result in a Rex pane.
 
 ## Frameworks
 
@@ -311,6 +315,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-pixels](https://github.com/rjayasin/rex-pixels) ![Stars](https://img.shields.io/github/stars/rjayasin/rex-pixels?style=social) - Draws images on macOS using one Rex pane per pixel.
 - [rexsurfer](https://github.com/grahamc/rex-shellway-surfer) ![Stars](https://img.shields.io/github/stars/grahamc/rex-shellway-surfer?style=social) - Opens a self-playing runner game beside a busy Rex pane.
 - [rexcube](https://github.com/rjayasin/rex-cube) ![Stars](https://img.shields.io/github/stars/rjayasin/rex-cube?style=social) - Arranges live Rex terminals on a Rubik's Cube you can turn, scramble, and solve.
+- [screensaver.rex](https://github.com/kevinswiber/screensaver.rex) ![Stars](https://img.shields.io/github/stars/kevinswiber/screensaver.rex?style=social) - Plays built-in or custom screensavers in floating Rex panes when you go idle.
 
 ## Official resources
 
