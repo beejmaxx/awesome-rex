@@ -128,6 +128,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [agentbus](https://github.com/stianfro/agentbus) ![Stars](https://img.shields.io/github/stars/stianfro/agentbus?style=social) - Discovers coding agents in Rex panes and wakes idle agents when messages arrive.
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
 - [agentmemory](https://github.com/rohitg00/agentmemory/tree/main/integrations/rex) - Adds Rex command palette actions to save and search memories shared by coding agents.
+- [crest](https://github.com/dcadenas/crest) - Durable inter-agent messaging, obligations, and cross-host coordination over Rex.
 
 ## Agent dashboards
 
