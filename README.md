@@ -160,6 +160,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [attn](https://github.com/samsar/attn) ![Stars](https://img.shields.io/github/stars/samsar/attn?style=social) - Groups agents by status in a terminal dashboard and jumps to their Rex tabs.
 - [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
+- [Hoopoe](https://github.com/garrensmith/hoopoe) - Todo list in a side panel that you and your coding agent both edit, with one list per project. ([demo](https://github.com/garrensmith/hoopoe/blob/main/assets/demo.png))
 
 ## Editors
 
