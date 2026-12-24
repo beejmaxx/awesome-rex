@@ -160,6 +160,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [attn](https://github.com/samsar/attn) ![Stars](https://img.shields.io/github/stars/samsar/attn?style=social) - Groups agents by status in a terminal dashboard and jumps to their Rex tabs.
 - [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
+- [fanclub](https://github.com/NMitchem/fanclub) - Shows the memory and CPU each Claude Code session uses on macOS, with the builds, tests, and servers it started.
 
 ## Editors
 
@@ -197,6 +198,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
 - [stet](https://github.com/majorgreys/stet) ![Stars](https://img.shields.io/github/stars/majorgreys/stet?style=social) - Typesets Markdown in a Rex pane and sends quotes and comments back to the coding agent.
+- [doodlebug](https://github.com/NMitchem/doodlebug) - Marks up screenshots in a Rex pane and pastes the notes into the coding agent beside it.
 
 ## Pickers and navigation
 
@@ -247,6 +249,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [wldk](https://github.com/lebr0nli/wldk) ![Stars](https://img.shields.io/github/stars/lebr0nli/wldk?style=social) - Displays Wayland apps in a Rex pane with mouse and keyboard input over SSH.
 - [Rexbox by ugurcancaykara](https://github.com/ugurcancaykara/rexbox) ![Stars](https://img.shields.io/github/stars/ugurcancaykara/rexbox?style=social) - Turns local music folders into playlists you can control from Rex on macOS.
 - [Loupe for Rex](https://github.com/tyler-johnson/loupe-for-rex) ![Stars](https://img.shields.io/github/stars/tyler-johnson/loupe-for-rex?style=social) - Previews local and remote files and sends file paths back to a selected Rex pane.
+- [unyap](https://github.com/NMitchem/unyap) - Draws a long Markdown file as a small clickable page and explains each part in plain words through Claude Code.
 
 ## Themes and appearance
 
@@ -293,6 +296,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Floax](https://github.com/Yahddyyp/rex-floax) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex-floax?style=social) - Toggles a floating shell in each Rex tab and keeps it running while hidden.
 - [slack-rex](https://github.com/kvkenyon/slack-rex) ![Stars](https://img.shields.io/github/stars/kvkenyon/slack-rex?style=social) - Shows Slack unread counts in the Rex session bar and lets you reply from any pane.
 - [trusted-rex](https://github.com/lorasis-security/trusted-rex) ![Stars](https://img.shields.io/github/stars/lorasis-security/trusted-rex?style=social) - Runs a local Intel TDX quote check on a Linux VM and shows the result in a Rex pane.
+- [whydisk](https://github.com/NMitchem/whydisk) - Charts what fills a Mac's disk, what grew, and what could be deleted.
+- [wiplash](https://github.com/NMitchem/wiplash) - Charts uncommitted, unpushed, and unreleased changes across your Claude Code projects.
+- [crickets](https://github.com/NMitchem/crickets) - Charts visits, stars, and downloads of your open source projects beside your launch posts.
 
 ## Frameworks
 
