@@ -197,6 +197,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
 - [stet](https://github.com/majorgreys/stet) ![Stars](https://img.shields.io/github/stars/majorgreys/stet?style=social) - Typesets Markdown in a Rex pane and sends quotes and comments back to the coding agent.
+- [Rex Sidebars](https://github.com/tchcd/rex-sidebars) - File tree on the left and the branch, its GitHub PR or GitLab MR, and commits on the right, as two read-only sidebars (rexplore and rexrepo).
 
 ## Pickers and navigation
 
