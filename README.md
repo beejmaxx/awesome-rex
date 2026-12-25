@@ -129,6 +129,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [agent-hub](https://github.com/oliver-kriska/agent-hub) ![Stars](https://img.shields.io/github/stars/oliver-kriska/agent-hub?style=social) - Routes questions and replies between local coding agents and shows their Rex pane activity.
 - [agentmemory](https://github.com/rohitg00/agentmemory/tree/main/integrations/rex) - Adds Rex command palette actions to save and search memories shared by coding agents.
 - [rex-approve](https://github.com/rashedInt32/rex-approve) ![Stars](https://img.shields.io/github/stars/rashedInt32/rex-approve?style=social) - Lets you approve or deny Claude Code permission requests from any Rex session on macOS.
+- [rex-sidebar](https://github.com/HanryYu/rex-sidebar) - Right-hand workspace sidebar (Rex 1.1 native Lua block & Ratatui TUI) beside coding agents for Git diffs, commit history, GitHub PR checks and reviews, subagents, project scripts, and live task controls. ([demo](https://github.com/HanryYu/rex-sidebar/blob/main/docs/sidebar-overview.png))
 
 ## Agent dashboards
 
