@@ -163,6 +163,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
 - [Agents for Rex](https://github.com/junr03/rex-agents) ![Stars](https://img.shields.io/github/stars/junr03/rex-agents?style=social) - Native Rex block for monitoring coding agents across hosts and jumping to their panes.
 
+- [rex-bots](https://github.com/xiahuaaaa/rex-bots) ![Stars](https://img.shields.io/github/stars/xiahuaaaa/rex-bots?style=social) - Local-first coding agent orchestrator and Bubble Tea L2 dashboard for up to 4 parallel BYOS agents (`claude`, `codex`, `gemini`, `opencode`, `agy`) in isolated Git worktrees. ([demo](https://github.com/xiahuaaaa/rex-bots/blob/main/docs/assets/demo.gif))
 ## Editors
 
 - [rex-navigator.nvim](https://github.com/baggiponte/rex-navigator.nvim) ![Stars](https://img.shields.io/github/stars/baggiponte/rex-navigator.nvim?style=social) - `Ctrl-h/j/k/l` across Neovim windows and Rex panes, like vim-tmux-navigator. ([demo](https://github.com/baggiponte/rex-navigator.nvim/blob/main/docs/assets/navigation.gif))
