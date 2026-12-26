@@ -162,6 +162,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
 - [Agents for Rex](https://github.com/junr03/rex-agents) ![Stars](https://img.shields.io/github/stars/junr03/rex-agents?style=social) - Native Rex block for monitoring coding agents across hosts and jumping to their panes.
+- [fanclub](https://github.com/NMitchem/fanclub) - Shows the memory and CPU each Claude Code session uses on macOS, with the builds, tests, and servers it started.
 
 ## Editors
 
@@ -200,6 +201,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-info](https://github.com/AlbertoBarrago/rex-info) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-info?style=social) - Shows changes, commits, pull request checks, and worktrees for the focused pane’s repository in a side panel.
 - [rex-annotate](https://github.com/alecharmon/rex-annotate) ![Stars](https://img.shields.io/github/stars/alecharmon/rex-annotate?style=social) - Answers agent output line by line with yes, no, or a note, then pastes every answer back at once. ([demo](https://cap.so/s/ypt4jsdpmk0m7t9))
 - [stet](https://github.com/majorgreys/stet) ![Stars](https://img.shields.io/github/stars/majorgreys/stet?style=social) - Typesets Markdown in a Rex pane and sends quotes and comments back to the coding agent.
+- [doodlebug](https://github.com/NMitchem/doodlebug) - Marks up screenshots in a Rex pane and pastes the notes into the coding agent beside it.
 
 ## Pickers and navigation
 
@@ -251,6 +253,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rexbox by ugurcancaykara](https://github.com/ugurcancaykara/rexbox) ![Stars](https://img.shields.io/github/stars/ugurcancaykara/rexbox?style=social) - Turns local music folders into playlists you can control from Rex on macOS.
 - [Loupe for Rex](https://github.com/tyler-johnson/loupe-for-rex) ![Stars](https://img.shields.io/github/stars/tyler-johnson/loupe-for-rex?style=social) - Previews local and remote files and sends file paths back to a selected Rex pane.
 - [rexamp](https://github.com/DEADBA5E/rexamp) ![Stars](https://img.shields.io/github/stars/DEADBA5E/rexamp?style=social) - Plays tracks in Rex with interactive waveforms and a library you can sort by BPM or key.
+- [unyap](https://github.com/NMitchem/unyap) - Draws a long Markdown file as a small clickable page and explains each part in plain words through Claude Code.
 
 ## Themes and appearance
 
@@ -299,6 +302,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [trusted-rex](https://github.com/lorasis-security/trusted-rex) ![Stars](https://img.shields.io/github/stars/lorasis-security/trusted-rex?style=social) - Runs a local Intel TDX quote check on a Linux VM and shows the result in a Rex pane.
 - [ha-rex](https://github.com/dimitrieh/ha-rex) ![Stars](https://img.shields.io/github/stars/dimitrieh/ha-rex?style=social) - Runs a Rex server in Home Assistant with Tailscale access and the `ha` CLI.
 - [things.rex](https://github.com/nikbrunner/things.rex) ![Stars](https://img.shields.io/github/stars/nikbrunner/things.rex?style=social) - Lets you manage Things 3 to-dos in a Rex popup or pane on macOS.
+- [whydisk](https://github.com/NMitchem/whydisk) - Charts what fills a Mac's disk, what grew, and what could be deleted.
+- [wiplash](https://github.com/NMitchem/wiplash) - Charts uncommitted, unpushed, and unreleased changes across your Claude Code projects.
+- [crickets](https://github.com/NMitchem/crickets) - Charts visits, stars, and downloads of your open source projects beside your launch posts.
 
 ## Frameworks
 
