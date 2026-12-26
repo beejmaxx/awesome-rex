@@ -311,6 +311,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [ratresume](https://github.com/orhun/ratresume) ![Stars](https://img.shields.io/github/stars/orhun/ratresume?style=social) - Lets Rust programs report their resume commands to Rex using OSC 7577.
 - [atlantis-ui](https://github.com/undefinedopcode/atlantis-ui) ![Stars](https://img.shields.io/github/stars/undefinedopcode/atlantis-ui?style=social) - Lua toolkit for drawing interactive widgets in Rex panes with Kitty graphics.
 - [clutch.rex](https://github.com/kevinswiber/clutch.rex) ![Stars](https://img.shields.io/github/stars/kevinswiber/clutch.rex?style=social) - Lua plugin manager that loads Rex plugins on demand and pins versions in a lockfile.
+- [rex_pack](https://github.com/rin2yh/rex-plugins/tree/main/lua/rex_pack#readme) - Loads Lua plugins from Git and can check out only the folders you need.
 
 ## Fun
 
