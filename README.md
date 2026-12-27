@@ -162,6 +162,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Conn](https://github.com/claytoncasey01/conn) ![Stars](https://img.shields.io/github/stars/claytoncasey01/conn?style=social) - Local dashboard for tracking Claude Code sessions, launching them in Rex, and replying to them.
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
 - [Agents for Rex](https://github.com/junr03/rex-agents) ![Stars](https://img.shields.io/github/stars/junr03/rex-agents?style=social) - Native Rex block for monitoring coding agents across hosts and jumping to their panes.
+- [rex-kanban](https://github.com/audreyt/rex-kanban) - Terminal board where agents ask and wait for your answer, with approval rules proved in Bend.
 
 ## Editors
 
