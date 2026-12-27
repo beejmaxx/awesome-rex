@@ -299,6 +299,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [trusted-rex](https://github.com/lorasis-security/trusted-rex) ![Stars](https://img.shields.io/github/stars/lorasis-security/trusted-rex?style=social) - Runs a local Intel TDX quote check on a Linux VM and shows the result in a Rex pane.
 - [ha-rex](https://github.com/dimitrieh/ha-rex) ![Stars](https://img.shields.io/github/stars/dimitrieh/ha-rex?style=social) - Runs a Rex server in Home Assistant with Tailscale access and the `ha` CLI.
 - [things.rex](https://github.com/nikbrunner/things.rex) ![Stars](https://img.shields.io/github/stars/nikbrunner/things.rex?style=social) - Lets you manage Things 3 to-dos in a Rex popup or pane on macOS.
+- [rex-bottle](https://github.com/indaco/rex-bottle) - Leaves one-line notes that open when an agent finishes, you return to a folder, or a port opens, with your own presets.
 
 ## Frameworks
 
