@@ -165,6 +165,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [alto](https://github.com/milesquarecomputerco/alto) ![Stars](https://img.shields.io/github/stars/milesquarecomputerco/alto?style=social) - Launches and tracks Claude Code in a separate Rex tab and Git worktree per Linear issue.
 - [Agents for Rex](https://github.com/junr03/rex-agents) ![Stars](https://img.shields.io/github/stars/junr03/rex-agents?style=social) - Native Rex block for monitoring coding agents across hosts and jumping to their panes.
 - [Agent Usage](https://github.com/Entwining/rex-plugins#agent_usage) - Compares coding agent quotas and reset times across Rex hosts on macOS.
+- [rex-tracker](https://github.com/mgarabed/rex-tracker) - Beads (`bd`) issue board that kicks off agents in new tabs and shows which one needs you, what's ready, and what's blocked. ([demo](https://github.com/mgarabed/rex-tracker/blob/main/docs/list.png))
 
 ## Editors
 
