@@ -89,7 +89,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-agent-kit](https://github.com/theJiawen/rex-agent-kit) ![Stars](https://img.shields.io/github/stars/theJiawen/rex-agent-kit?style=social) - Tiles every tab into one grid and back, plus a key for a Claude Code tab. ([demo](https://github.com/theJiawen/rex-agent-kit/blob/main/docs/agent-wall.gif))
 - [ah](https://github.com/david-crespo/ah) ![Stars](https://img.shields.io/github/stars/david-crespo/ah?style=social) - HTML tools such as dashboards and diff viewers that talk back to your agent. ([demo](https://github.com/david-crespo/ah#readme))
 - [Amber](https://amber.benhid.dev/) - Suggests `CLAUDE.md` changes when a Claude Code session goes idle.
-- [Pi runbook](https://github.com/polo871209/dotfiles/tree/main/.pi/agent/extensions/runbook) - Turns commands from Pi agents into steps you run, paste, or copy.
+- [Pi runbook](https://github.com/polohi98/dotfiles/tree/main/.pi/agent/extensions/runbook) - Turns commands from Pi agents into steps you run, paste, or copy.
 - [rexgram](https://github.com/beejmaxx/rexgram) ![Stars](https://img.shields.io/github/stars/beejmaxx/rexgram?style=social) - Talk to the Claude Code and Codex agents in your panes from Telegram.
 - [rex-launch](https://github.com/nicosuave/rex-launch) ![Stars](https://img.shields.io/github/stars/nicosuave/rex-launch?style=social) - Popup that launches Claude Code or Codex with a prompt in a new Git worktree.
 - [rex-mcp-bridge](https://github.com/fatwang2/rex-mcp-bridge) ![Stars](https://img.shields.io/github/stars/fatwang2/rex-mcp-bridge?style=social) - MCP server that lets agents read and run commands in visible Rex windows.
@@ -120,7 +120,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Namedrop](https://github.com/ericbust/namedrop/blob/HEAD/docs/rex.md) - Lets agents send requests and replies between named Rex panes using @mentions.
 - [tackroom](https://github.com/yourconscience/tackroom) ![Stars](https://img.shields.io/github/stars/yourconscience/tackroom?style=social) - Syncs skills, MCP servers and hooks across coding agents, with a Rex workspace for its status and crons.
 - [ah01](https://github.com/m01n-digital/ah01) ![Stars](https://img.shields.io/github/stars/m01n-digital/ah01?style=social) - Multi-agent conductor (pronounced "ahoy") that runs Claude Code, Codex, and Antigravity in visible panes, with a live board, a mobile PWA, and cross-model review. ([demo](https://ah01.m01n.com/assets/media/ah01-action-demo.mp4))
-- [rex-agent-launcher](https://github.com/ryanjayleyva/rex-agent-launcher) ![Stars](https://img.shields.io/github/stars/ryanjayleyva/rex-agent-launcher?style=social) - Starts any of 21 terminal coding agents with one keypress from a popup or side pane, remembers your last pick, and installs missing ones.
+- [rex-agent-launcher](https://github.com/ryanjayleyva/agent-deck) ![Stars](https://img.shields.io/github/stars/ryanjayleyva/agent-deck?style=social) - Starts any of 21 terminal coding agents with one keypress from a popup or side pane, remembers your last pick, and installs missing ones.
 - [rex-blockyank](https://github.com/xiahuaaaa/rex-blockyank) ![Stars](https://img.shields.io/github/stars/xiahuaaaa/rex-blockyank?style=social) - Pure-Lua plugin that copies cross-session pane references, verified agent transcript paths, and screen snapshots to the system clipboard.
 - [rex-agent-fork](https://github.com/Graffioh/rex-agent-fork) ![Stars](https://img.shields.io/github/stars/Graffioh/rex-agent-fork?style=social) - Forks a coding agent session into a new Rex pane with selected text as the prompt.
 - [Effort](https://github.com/connorbell133/Effort) ![Stars](https://img.shields.io/github/stars/connorbell133/Effort?style=social) - Runs Claude Code and Codex in parallel Rex panes with a shared inbox for questions and reports.
@@ -232,7 +232,6 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 
 ## Previews and media
 
-- [Rex Markdown for Pi](https://github.com/jal-co/dotfiles/tree/main/tools/rex-markdown) - Previews Markdown links from Pi beside the originating pane on macOS.
 - [krd](https://github.com/zzjcool/krd) ![Stars](https://img.shields.io/github/stars/zzjcool/krd?style=social) - Shows and controls a macOS desktop in a Rex pane over SSH with Kitty graphics.
 - [tkmp](https://github.com/tfcace/tkmp) ![Stars](https://img.shields.io/github/stars/tfcace/tkmp?style=social) - Live Markdown and Mermaid previews in a pane through Kitty graphics.
 - [md-viewer](https://github.com/good-banana/rexworks/tree/main/md-viewer) - Renders Markdown in a Rex pane with links, search, and live updates.
@@ -288,7 +287,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [notirex](https://github.com/omenlog/notirex) ![Stars](https://img.shields.io/github/stars/omenlog/notirex?style=social) - Shows native macOS notifications from Rex custom actions without taking keyboard focus.
 - [tman](https://github.com/kkukshtel/tman) ![Stars](https://img.shields.io/github/stars/kkukshtel/tman?style=social) - Runs tasks from VS Code `tasks.json` files in floating Rex panes.
 - [jira-rex](https://github.com/snurre/jira-rex) ![Stars](https://img.shields.io/github/stars/snurre/jira-rex?style=social) - Opens Jira boards and backlogs in a floating Rex window for browsing and editing tickets.
-- [rex-auto-title](https://github.com/Ziy1-Tan/rex-auto-title) ![Stars](https://img.shields.io/github/stars/Ziy1-Tan/rex-auto-title?style=social) - Names tabs from their folder, Git branch, and coding agent topic, without an LLM.
+- [rex-auto-title](https://github.com/ziyics/rex-auto-title) ![Stars](https://img.shields.io/github/stars/ziyics/rex-auto-title?style=social) - Names tabs from their folder, Git branch, and coding agent topic, without an LLM.
 - [rex-herdr-keybinding](https://github.com/kvoon3/rex-herdr-keybinding) ![Stars](https://img.shields.io/github/stars/kvoon3/rex-herdr-keybinding?style=social) - Use [Herdr Keybinding](https://herdr.dev/tui/docs/keyboard/) in Rex.
 - [rexbox](https://github.com/acoyfellow/rexbox) ![Stars](https://img.shields.io/github/stars/acoyfellow/rexbox?style=social) - Linux boxes in Docker or on Cloudflare, with their shells, previews, and VS Code in Rex panes.
 - [rexpresence](https://github.com/Luqueee/rexpresence) ![Stars](https://img.shields.io/github/stars/Luqueee/rexpresence?style=social) - Discord Rich Presence for Rex, with pause and per-group privacy controls.
