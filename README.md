@@ -83,6 +83,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [PuddleJumper](https://github.com/undefinedopcode/puddle-jumper) ![Stars](https://img.shields.io/github/stars/undefinedopcode/puddle-jumper?style=social) - Opens local and remote Rex sessions as tabs and split panes on Linux and macOS.
 - [Herdr Mobile Relay](https://github.com/0cv/herdr-mobile-relay/blob/HEAD/docs/rex.md) - Mobile web app for managing Rex sessions and replying to agents across machines.
 - [rextile](https://github.com/JRMurr/rextile) ![Stars](https://img.shields.io/github/stars/JRMurr/rextile?style=social) - Tiles Rex panes as Ghostty windows in Hyprland, with one workspace per tab.
+- [awaex](https://github.com/WWW4R4E/awaex) - Third-party Rex desktop client built with AwAUI and .NET 11.
 
 ## Coding agents
 
