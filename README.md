@@ -187,6 +187,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-types](https://github.com/jocades/rex-types) ![Stars](https://img.shields.io/github/stars/jocades/rex-types?style=social) - Adds Lua language server completions, type information, and hover documentation for the Rex Lua API.
 - [rex-navigator](https://github.com/fdarian/rex-navigator) ![Stars](https://img.shields.io/github/stars/fdarian/rex-navigator?style=social) - Moves focus between Neovim splits and Rex panes with the same keys, including over SSH.
 - [rex-im-select](https://github.com/nshcr/rex-im-select) ![Stars](https://img.shields.io/github/stars/nshcr/rex-im-select?style=social) - Switches your local input method when you change modes in Vim or Neovim over Rex.
+- [rex-hop.nvim](https://github.com/lostcycle/rex-hop.nvim) - Moves between Neovim splits and Rex panes with Ctrl-h/j/k/l.
 
 ## Code review
 
