@@ -372,6 +372,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-bottle](https://github.com/indaco/rex-bottle) - Leaves one-line notes that open when an agent finishes, you return to a folder, or a port opens, with your own presets.
 - [rex-snippets](https://github.com/hellolib/rex-snippets) - Snippet manager that saves reusable commands and inserts or runs them in the focused terminal.
 - [rex-gpu](https://github.com/superjackche/rex-gpu) - Live NVIDIA GPU, per-GPU process, and unified vLLM/SGLang/1CatRT inference telemetry HUD with 60 FPS Kitty Graphics charts.
+- [ReMynd](https://remyndai.com/cli/) - Lets Claude Code or Codex in a Rex pane find earlier error messages in your Mac’s recorded screen history.
 
 ## Frameworks
 
