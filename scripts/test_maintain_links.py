@@ -1,6 +1,9 @@
 import importlib.util
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -44,12 +47,27 @@ class MaintainTests(unittest.TestCase):
 
     def test_lookup_separates_not_found_from_errors(self):
         class Result:
-            stdout = ('{"data": {"r0": {"nameWithOwner": "new/place"}, "r1": null, "r2": null},'
+            stdout = ('{"data": {"r0": {"nameWithOwner": "new/place", "isArchived": true}, "r1": null, "r2": null},'
                       ' "errors": [{"type": "NOT_FOUND", "path": ["r1"]}, {"type": "RATE_LIMITED", "path": ["r2"]}]}')
             stderr = ""
         with patch.object(maintain.subprocess, "run", return_value=Result()):
             self.assertEqual(maintain.lookup(["old/name", "b/gone", "d/flaky"]),
-                             {"old/name": "new/place", "b/gone": None})
+                             ({"old/name": "new/place", "b/gone": None}, {"new/place"}))
+
+    def test_archived_repo_with_section_link_is_reported_and_kept(self):
+        with TemporaryDirectory() as tmp:
+            readme = Path(tmp, "README.md")
+            entry = "- [tool](https://github.com/a/tool#rex) - Opens a Rex pane.\n"
+            readme.write_text(entry)
+            output = StringIO()
+            with patch.object(maintain.sys, "argv", ["maintain-links", "--readme", str(readme)]), \
+                 patch.object(maintain, "lookup", return_value=({"a/tool": "a/tool"}, {"a/tool"})) as lookup, \
+                 patch.dict(maintain.os.environ, {"GITHUB_STEP_SUMMARY": str(Path(tmp, "summary"))}), \
+                 redirect_stdout(output):
+                self.assertEqual(maintain.main(), 0)
+            lookup.assert_called_once_with(["a/tool"])
+            self.assertIn("Archived (review): https://github.com/a/tool", Path(tmp, "summary").read_text())
+            self.assertEqual(readme.read_text(), entry)
 
 
 if __name__ == "__main__":

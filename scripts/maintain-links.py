@@ -6,6 +6,7 @@ repository lives now:
 
 - renamed or transferred: the entry's GitHub URLs (link, demo, badge) move to the new name;
 - deleted, or made private: the entry is removed (git history keeps it).
+- archived: the repository is listed in the run summary for a maintainer to review.
 
 If more than a few entries look deleted at once, nothing is removed, since that points
 to an API problem rather than many projects vanishing. Links outside GitHub can't be
@@ -30,7 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r"^- \[([^\]]+)\]\((https?://[^)\s]+)\)(?: !\[Stars\]\([^)\s]+\))? - ")
-GITHUB = re.compile(r"^https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?(?=/|$)")
+GITHUB = re.compile(r"^https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?(?=[/?#]|$)")
 BATCH = 50
 spec = importlib.util.spec_from_file_location("stars", ROOT / "scripts/update-stars.py")
 stars = importlib.util.module_from_spec(spec)
@@ -43,12 +44,13 @@ def github_repo(url):
 
 
 def lookup(repos):
-    """Map each owner/name to its current owner/name, or None when GitHub can't find it."""
+    """Return the current names (None for missing repos) and the set of archived names."""
     found = {}
+    archived = set()
     for start in range(0, len(repos), BATCH):
         chunk = repos[start:start + BATCH]
         fields = " ".join(
-            f'r{i}: repository(owner: {json.dumps(r.split("/")[0])}, name: {json.dumps(r.split("/")[1])}) {{ nameWithOwner }}'
+            f'r{i}: repository(owner: {json.dumps(r.split("/")[0])}, name: {json.dumps(r.split("/")[1])}) {{ nameWithOwner isArchived }}'
             for i, r in enumerate(chunk))
         result = subprocess.run(["gh", "api", "graphql", "-f", f"query={{ {fields} }}"],
                                 capture_output=True, text=True, timeout=120)
@@ -62,10 +64,12 @@ def lookup(repos):
             node = data.get(f"r{i}")
             if node:
                 found[repo] = node["nameWithOwner"]
+                if node["isArchived"]:
+                    archived.add(node["nameWithOwner"])
             elif f"r{i}" in missing:
                 found[repo] = None
             # Anything else (rate limit, outage) is left out, so the entry is left alone.
-    return found
+    return found, archived
 
 
 def site_ok(url):
@@ -115,12 +119,13 @@ def main():
     lines = text.splitlines()
     urls = [m.group(2) for m in map(ENTRY.match, lines) if m]
     repos = sorted({r for r in map(github_repo, urls) if r})
-    current = lookup(repos)
+    current, archived = lookup(repos)
     lines, renamed, removed, held = repair(lines, current, max_removals=max(3, len(repos) // 20))
     broken_sites = [u for u in urls if not github_repo(u) and not site_ok(u)]
 
     report = [f"Checked {len(repos)} GitHub repositories and {len(urls) - sum(1 for u in urls if github_repo(u))} other links."]
     report += [f"- Renamed: {r}" for r in renamed]
+    report += [f"- Archived (review): https://github.com/{r}" for r in sorted(archived, key=str.casefold)]
     report += [f"- Removed (repository deleted or private): {r}" for r in removed]
     report += [f"- Not removed, too many at once (check by hand): {r}" for r in held]
     report += [f"- Not reachable (left in place): {u}" for u in broken_sites]

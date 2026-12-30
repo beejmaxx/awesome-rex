@@ -11,22 +11,11 @@ scripts/update-from-showcase.py instead.
 """
 import argparse
 import json
-import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO = re.compile(r"https://github\.com/([\w.-]+/[\w.-]+)")
-# GitHub paths that aren't repositories.
-SKIP_OWNERS = {"user-attachments", "orgs", "settings", "features", "sponsors"}
-SKIP_REPOS = {"beejmaxx/awesome-rex"}  # Announcements of this list aren't additions.
-
-
-def repositories(text):
-    for repo in REPO.findall(text):
-        repo = repo.rstrip(".").removesuffix(".git")
-        if repo.split("/")[0].lower() not in SKIP_OWNERS:
-            yield repo
+from github_discovery import SKIP_REPOS, repositories
 
 
 def messages(path):
