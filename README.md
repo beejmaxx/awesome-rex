@@ -95,6 +95,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Float](https://github.com/wwydmanski/rex-float) - Floating macOS panel on a hotkey, a fuller replacement for Rex's quick terminal, with sessions, tabs, splits, and remote hosts. ([demo](https://github.com/wwydmanski/rex-float/blob/main/images/rex-float.png))
 - [rex-mobile](https://github.com/OmerOz007/rex-mobile) - Connects to a running Rex terminal from a mobile web browser.
 - [awaex](https://github.com/WWW4R4E/awaex) - Third-party Rex desktop client built with AwAUI and .NET 11.
+- [dinorex](https://github.com/flozero/dinorex) - Unofficial native Linux client for Wayland, modeled on the Rex app for Mac, with split panes and remote hosts.
 
 ## Coding agents
 
