@@ -56,7 +56,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 
 - [rexume](https://github.com/Entwining/rexume) ![Stars](https://img.shields.io/github/stars/Entwining/rexume?style=social) - Restores agent conversations and routes worker results back to the agent that asked.
 - [rexurrect](https://github.com/cemcatik/rexurrect) ![Stars](https://img.shields.io/github/stars/cemcatik/rexurrect?style=social) - Saves and recreates sessions after a crash or reboot, like tmux-resurrect.
-- [rex-sessions](https://github.com/AlbertoBarrago/rex-sessions) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-sessions?style=social) - Saves and restores layouts and working directories, with macOS autosave.
+- [rex-sessions](https://github.com/AlbertoBarrago/rex-sessions) ![Stars](https://img.shields.io/github/stars/AlbertoBarrago/rex-sessions?style=social) - Saves layouts and working directories before upgrading to a Rex release with built-in session restore.
 - [rex-agent-archive](https://github.com/unknowntheory/rex-agent-archive) ![Stars](https://img.shields.io/github/stars/unknowntheory/rex-agent-archive?style=social) - Archives Claude Code and Codex conversations when tabs close, to resume later.
 - [rex-agent-resume](https://github.com/YangJonghun/rex-agent-resume) ![Stars](https://img.shields.io/github/stars/YangJonghun/rex-agent-resume?style=social) - Resumes coding agents in their original panes after a server restart on macOS.
 - [rex-restore-claude](https://github.com/marfillaster/rex-restore-claude) ![Stars](https://img.shields.io/github/stars/marfillaster/rex-restore-claude?style=social) - Puts a Claude Code resume command in each pane's prompt after a restart.
@@ -68,6 +68,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rxr](https://github.com/iTofu/rxr) ![Stars](https://img.shields.io/github/stars/iTofu/rxr?style=social) - Keeps per-pane command history and prefills agent resume commands in zsh after a Rex server restart.
 - [rex-claude-history](https://github.com/hermanschutte/rex-claude-history) - Lists closed Claude Code sessions from local and remote Rex hosts in the command palette and reopens one in a new tab.
 - [rex-agent-resume by wuyuxiangX](https://github.com/wuyuxiangX/rex-agent-resume) - Restores `agy`, `codex`, `pi`, and built-in coding agents across Rex restarts with tiered permission matching and proxy environment preservation.
+- [memex](https://github.com/nicosuave/memex/blob/main/docs/rex.md) - Searches past coding agent sessions from a Rex pane and resumes a conversation in a new tab or jumps to its running pane.
 
 ## Clients
 
@@ -152,6 +153,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-sidebar](https://github.com/HanryYu/rex-sidebar) - Right-hand workspace sidebar (Rex 1.1 native Lua block & Ratatui TUI) beside coding agents for Git diffs, commit history, GitHub PR checks and reviews, subagents, project scripts, and live task controls. ([demo](https://github.com/HanryYu/rex-sidebar/blob/main/docs/sidebar-overview.png))
 - [rex-reload-pi](https://github.com/georgeharker/rex-reload-pi) - Sends `/reload` to every idle Pi agent pane from one command palette action.
 - [crest](https://github.com/dcadenas/crest) - Durable inter-agent messaging, obligations, and cross-host coordination over Rex.
+- [Axel](https://github.com/lgalabru/axel) ![Stars](https://img.shields.io/github/stars/lgalabru/axel?style=social) - Runs named coding agents in Rex and lets one agent hand a task to another in the same persistent thread.
 
 ## Agent dashboards
 
@@ -373,6 +375,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-snippets](https://github.com/hellolib/rex-snippets) - Snippet manager that saves reusable commands and inserts or runs them in the focused terminal.
 - [rex-gpu](https://github.com/superjackche/rex-gpu) - Live NVIDIA GPU, per-GPU process, and unified vLLM/SGLang/1CatRT inference telemetry HUD with 60 FPS Kitty Graphics charts.
 - [ReMynd](https://remyndai.com/cli/) - Lets Claude Code or Codex in a Rex pane find earlier error messages in your Mac’s recorded screen history.
+- [tsk](https://github.com/smarzban/tsk#add-to-rex) - Opens a shared task board beside the focused Rex pane and captures a new task with a keyboard shortcut.
 
 ## Frameworks
 
