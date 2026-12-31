@@ -222,6 +222,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-im-select](https://github.com/nshcr/rex-im-select) ![Stars](https://img.shields.io/github/stars/nshcr/rex-im-select?style=social) - Switches your local input method when you change modes in Vim or Neovim over Rex.
 - [Rex Tabs](https://github.com/jasperchan/vscode-rex-tabs) ![Stars](https://img.shields.io/github/stars/jasperchan/vscode-rex-tabs?style=social) - Unofficial VS Code extension that opens a Rex session's panes as VS Code terminals and lists its tabs in the status bar. ([demo](https://github.com/jasperchan/vscode-rex-tabs/blob/main/media/demo.gif))
 - [rex-hop.nvim](https://github.com/lostcycle/rex-hop.nvim) ![Stars](https://img.shields.io/github/stars/lostcycle/rex-hop.nvim?style=social) - Moves between Neovim splits and Rex panes with Ctrl-h/j/k/l.
+- [Vex Motions](https://github.com/d-daemon/vex-motions) - Teaches Vim motions through short daily Neovim rounds in a floating pane, with a coach that spots slow habits as you edit.
 
 ## Code review
 
@@ -322,6 +323,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Catppuccin for Rex](https://github.com/Yahddyyp/rex) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex?style=social) - Provides all four Catppuccin palettes as importable Rex themes.
 - [rexbones.nvim](https://github.com/zchrysaylor/rexbones.nvim) ![Stars](https://img.shields.io/github/stars/zchrysaylor/rexbones.nvim?style=social) - Neovim colorschemes based on Rex palettes with optional theme syncing on macOS.
 - [Gallery Zero](https://github.com/BigCactusLabs/gallery-zero) ![Stars](https://img.shields.io/github/stars/BigCactusLabs/gallery-zero?style=social) - Fifty-six color themes after eight painters, with a floating Lua picker and `g0` CLI for per-pane, per-tab, and per-session themes.
+- [HexRex](https://github.com/d-daemon/HexRex) - Theme manager for macOS that previews color themes live across the current tab's panes, with a built-in theme editor.
 
 ## Workflow utilities
 
