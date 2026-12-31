@@ -278,6 +278,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-ssh](https://github.com/hellolib/rex-ssh) ![Stars](https://img.shields.io/github/stars/hellolib/rex-ssh?style=social) - SSH connection manager with a searchable host panel, managed OpenSSH config, keyring-backed credentials, and one-key connections.
 - [rex-files](https://github.com/kelvin-lc/rex-files) ![Stars](https://img.shields.io/github/stars/kelvin-lc/rex-files?style=social) - Live file tree sidebar that tracks your shell's working directory and opens files through Rex's native picker. ([demo](https://github.com/kelvin-lc/rex-files/blob/main/docs/demo.gif))
 - [rex-window-picker](https://github.com/KalleChen/rex-window-picker) ![Stars](https://img.shields.io/github/stars/KalleChen/rex-window-picker?style=social) - Searches tabs across sessions, listing each tab once, with an optional fzf picker, Vim keys, and pane previews. ([demo](https://github.com/KalleChen/rex-window-picker/blob/main/docs/fzf-picker.gif))
+- [rex-scout](https://github.com/JonnyWalker81/rex-scout) - Finds panes on any of your machines by number, title, or the text in them, with your most visited first. ([demo](https://github.com/JonnyWalker81/rex-scout/blob/main/docs/demo.gif))
 
 ## Previews and media
 
