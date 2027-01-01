@@ -298,6 +298,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-explorer](https://github.com/bingryan/rex-explorer) ![Stars](https://img.shields.io/github/stars/bingryan/rex-explorer?style=social) - Sidebar for switching Rex sessions and browsing projects, agents, files, and Git changes.
 - [rex-browser](https://github.com/weirdo-adam/rex-browser) ![Stars](https://img.shields.io/github/stars/weirdo-adam/rex-browser?style=social) - Opens the current directory in a Rex file browser pane and reveals local files in Finder.
 - [rexide](https://github.com/alexrlocke/rexide) ![Stars](https://img.shields.io/github/stars/alexrlocke/rexide?style=social) - Fuzzy file picker that opens files in editors or sends paths to shells and coding agents.
+- [rex-scout](https://github.com/JonnyWalker81/rex-scout) - Finds panes on any of your machines by number, title, or the text in them, with your most visited first. ([demo](https://github.com/JonnyWalker81/rex-scout/blob/main/docs/demo.gif))
 
 ## Previews and media
 
