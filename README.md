@@ -163,6 +163,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Roar](https://github.com/zblauser/Roar) ![Stars](https://img.shields.io/github/stars/zblauser/Roar?style=social) - Reads agent replies aloud and transcribes your speech into the agent’s Rex pane.
 - [rex-develop](https://github.com/captjt/rex-develop) ![Stars](https://img.shields.io/github/stars/captjt/rex-develop?style=social) - Runs agents in Rex to turn assigned Linear or GitHub issues into draft pull requests.
 - [Muster](https://github.com/aacruzgon/muster/tree/main/tools/rex-agent) - Assigns tasks from a shared queue to coding agents in Rex tabs across machines.
+- [agentchute-rex](https://github.com/AlexAvilov/agentchute-rex) - Simple and flexible mail for teams of coding agents in Rex: Claude Code, Codex, Grok and Antigravity work together on a project in teams of any size. ([demo](https://github.com/AlexAvilov/agentchute-rex/blob/main/docs/demo.gif))
 
 ## Agent dashboards
 
