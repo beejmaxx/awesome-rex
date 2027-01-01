@@ -51,6 +51,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-session-picker](https://github.com/raysuliteanu/rex-session-picker) ![Stars](https://img.shields.io/github/stars/raysuliteanu/rex-session-picker?style=social) - Picker for local and remote Rex sessions and zoxide directories, with fzf and native palette modes.
 - [rex-worktree](https://github.com/wuyuxiangX/rex-worktree) ![Stars](https://img.shields.io/github/stars/wuyuxiangX/rex-worktree?style=social) - Maps each Git repository to a Rex session and each worktree to a tab, with native branch pickers, sub-millisecond removal, and `.env` copy hooks. ([demo](https://github.com/wuyuxiangX/rex-worktree/blob/main/docs/preview.png))
 - [rex-tidy-sidebar](https://github.com/yuyongyan29-dev/rex-tidy-sidebar) ![Stars](https://img.shields.io/github/stars/yuyongyan29-dev/rex-tidy-sidebar?style=social) - One-shortcut Lua plugin that groups scattered tabs into project sessions, renames, sorts, and optionally collapses others. ([demo](https://github.com/yuyongyan29-dev/rex-tidy-sidebar/blob/main/docs/demo.gif))
+- [rex-workspaces by babarot](https://github.com/babarot/rex-workspaces) ![Stars](https://img.shields.io/github/stars/babarot/rex-workspaces?style=social) - Opens each Git repository in its own Rex session with a tab for each worktree.
+- [rex-microsandbox](https://github.com/superradcompany/rex-microsandbox) ![Stars](https://img.shields.io/github/stars/superradcompany/rex-microsandbox?style=social) - Launches Rex sessions in local or cloud Microsandbox microVMs.
 
 ## Recovery
 
@@ -69,6 +71,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-claude-history](https://github.com/hermanschutte/rex-claude-history) ![Stars](https://img.shields.io/github/stars/hermanschutte/rex-claude-history?style=social) - Lists closed Claude Code sessions from local and remote Rex hosts in the command palette and reopens one in a new tab.
 - [rex-agent-resume by wuyuxiangX](https://github.com/wuyuxiangX/rex-agent-resume) ![Stars](https://img.shields.io/github/stars/wuyuxiangX/rex-agent-resume?style=social) - Restores `agy`, `codex`, `pi`, and built-in coding agents across Rex restarts with tiered permission matching and proxy environment preservation.
 - [memex](https://github.com/nicosuave/memex/blob/main/docs/rex.md) - Searches past coding agent sessions from a Rex pane and resumes a conversation in a new tab or jumps to its running pane.
+- [rex-extras](https://github.com/yclian/skills/blob/master/rex-extras/references/agy-resume.md) - Restores each pane's Antigravity CLI (`agy`) conversation after a Rex server restart.
 
 ## Clients
 
@@ -95,6 +98,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Rex Float](https://github.com/wwydmanski/rex-float) ![Stars](https://img.shields.io/github/stars/wwydmanski/rex-float?style=social) - Floating macOS panel on a hotkey, a fuller replacement for Rex's quick terminal, with sessions, tabs, splits, and remote hosts. ([demo](https://github.com/wwydmanski/rex-float/blob/main/images/rex-float.png))
 - [rex-mobile](https://github.com/OmerOz007/rex-mobile) ![Stars](https://img.shields.io/github/stars/OmerOz007/rex-mobile?style=social) - Connects to a running Rex terminal from a mobile web browser.
 - [awaex](https://github.com/WWW4R4E/awaex) ![Stars](https://img.shields.io/github/stars/WWW4R4E/awaex?style=social) - Third-party Rex desktop client built with AwAUI and .NET 11.
+- [dinorex](https://github.com/flozero/dinorex) ![Stars](https://img.shields.io/github/stars/flozero/dinorex?style=social) - Unofficial native Linux client for Wayland with split panes and support for local and remote Rex sessions.
+- [Rex Blood](https://github.com/archcorsair/rex-blood) ![Stars](https://img.shields.io/github/stars/archcorsair/rex-blood?style=social) - Unofficial Linux client for local and remote Rex sessions on Wayland and X11.
 
 ## Coding agents
 
@@ -154,6 +159,10 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-reload-pi](https://github.com/georgeharker/rex-reload-pi) ![Stars](https://img.shields.io/github/stars/georgeharker/rex-reload-pi?style=social) - Sends `/reload` to every idle Pi agent pane from one command palette action.
 - [crest](https://github.com/dcadenas/crest) ![Stars](https://img.shields.io/github/stars/dcadenas/crest?style=social) - Durable inter-agent messaging, obligations, and cross-host coordination over Rex.
 - [Axel](https://github.com/lgalabru/axel) ![Stars](https://img.shields.io/github/stars/lgalabru/axel?style=social) - Runs named coding agents in Rex and lets one agent hand a task to another in the same persistent thread.
+- [rex-collab](https://github.com/tinytub/rex-collab) ![Stars](https://img.shields.io/github/stars/tinytub/rex-collab?style=social) - Assigns tasks to new or running coding agents in Rex panes and collects their reports.
+- [Roar](https://github.com/zblauser/Roar) ![Stars](https://img.shields.io/github/stars/zblauser/Roar?style=social) - Reads agent replies aloud and transcribes your speech into the agent’s Rex pane.
+- [rex-develop](https://github.com/captjt/rex-develop) ![Stars](https://img.shields.io/github/stars/captjt/rex-develop?style=social) - Runs agents in Rex to turn assigned Linear or GitHub issues into draft pull requests.
+- [Muster](https://github.com/aacruzgon/muster/tree/main/tools/rex-agent) - Assigns tasks from a shared queue to coding agents in Rex tabs across machines.
 
 ## Agent dashboards
 
@@ -198,6 +207,10 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-bots](https://github.com/xiahuaaaa/rex-bots) ![Stars](https://img.shields.io/github/stars/xiahuaaaa/rex-bots?style=social) - Runs up to four coding agents in isolated Git worktrees and shows their progress in a terminal dashboard.
 - [rex-kanban](https://github.com/audreyt/rex-kanban) ![Stars](https://img.shields.io/github/stars/audreyt/rex-kanban?style=social) - Terminal board where agents ask and wait for your answer, with approval rules proved in Bend.
 - [rex-tracker](https://github.com/mgarabed/rex-tracker) ![Stars](https://img.shields.io/github/stars/mgarabed/rex-tracker?style=social) - Beads (`bd`) issue board that kicks off agents in new tabs and shows which one needs you, what's ready, and what's blocked. ([demo](https://github.com/mgarabed/rex-tracker/blob/main/docs/list.png))
+- [rex-inbox](https://github.com/captjt/rex-inbox) ![Stars](https://img.shields.io/github/stars/captjt/rex-inbox?style=social) - Collects questions, permission requests, and messages from Rex agents in one inbox on your Mac or phone.
+- [Wheelhouse](https://github.com/captjt/wheelhouse) ![Stars](https://img.shields.io/github/stars/captjt/wheelhouse?style=social) - Tracks each Rex agent’s work and lets you review pull requests from your Mac or phone.
+- [rex-agent-dash](https://github.com/fujingzhai/youxia-rex-plugins/tree/main/rex-agent-dash#english) - Chinese-language sidebar for jumping to earlier agent prompts and tracking usage and costs in Rex.
+- [rex-agent-sidebar](https://github.com/NakamaDevs/rex-agent-sidebar) ![Stars](https://img.shields.io/github/stars/NakamaDevs/rex-agent-sidebar?style=social) - Shows Claude Code and Codex conversations and permission requests in a sidebar on Apple silicon Macs.
 
 ## Editors
 
@@ -222,6 +235,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-im-select](https://github.com/nshcr/rex-im-select) ![Stars](https://img.shields.io/github/stars/nshcr/rex-im-select?style=social) - Switches your local input method when you change modes in Vim or Neovim over Rex.
 - [Rex Tabs](https://github.com/jasperchan/vscode-rex-tabs) ![Stars](https://img.shields.io/github/stars/jasperchan/vscode-rex-tabs?style=social) - Unofficial VS Code extension that opens a Rex session's panes as VS Code terminals and lists its tabs in the status bar. ([demo](https://github.com/jasperchan/vscode-rex-tabs/blob/main/media/demo.gif))
 - [rex-hop.nvim](https://github.com/lostcycle/rex-hop.nvim) ![Stars](https://img.shields.io/github/stars/lostcycle/rex-hop.nvim?style=social) - Moves between Neovim splits and Rex panes with Ctrl-h/j/k/l.
+- [Vex Motions](https://github.com/d-daemon/vex-motions) ![Stars](https://img.shields.io/github/stars/d-daemon/vex-motions?style=social) - Teaches Vim motions in a floating Rex pane with daily Neovim exercises and a coach that flags inefficient keystrokes.
+- [rex.nvim by floatdrop](https://github.com/floatdrop/rex.nvim) ![Stars](https://img.shields.io/github/stars/floatdrop/rex.nvim?style=social) - Opens Neovim splits and the project tree in native Rex panes.
 
 ## Code review
 
@@ -246,6 +261,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-review](https://github.com/mysticcoders/claude-skills-shared/tree/main/skills/rex-review) - Claude Code skill that opens a Rex split with Codex or Claude as a reviewer and loops review and fixes until no important findings remain.
 - [Rex Sidebars](https://github.com/tchcd/rex-sidebars) ![Stars](https://img.shields.io/github/stars/tchcd/rex-sidebars?style=social) - File tree on the left and the branch, its GitHub PR or GitLab MR, and commits on the right, as two read-only sidebars (rexplore and rexrepo).
 - [doodlebug](https://github.com/NMitchem/doodlebug) ![Stars](https://img.shields.io/github/stars/NMitchem/doodlebug?style=social) - Marks up screenshots in a Rex pane and pastes the notes into the coding agent beside it.
+- [rexiew](https://github.com/babarot/rexiew) ![Stars](https://img.shields.io/github/stars/babarot/rexiew?style=social) - Shows a live Git diff beside a coding agent in Rex and pastes line comments into its pane.
+- [rex-reviewer](https://github.com/captjt/rex-reviewer) ![Stars](https://img.shields.io/github/stars/captjt/rex-reviewer?style=social) - Runs GitHub pull request reviews in Rex and uses a separate agent to verify each finding.
 
 ## Pickers and navigation
 
@@ -278,6 +295,9 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-ssh](https://github.com/hellolib/rex-ssh) ![Stars](https://img.shields.io/github/stars/hellolib/rex-ssh?style=social) - SSH connection manager with a searchable host panel, managed OpenSSH config, keyring-backed credentials, and one-key connections.
 - [rex-files](https://github.com/kelvin-lc/rex-files) ![Stars](https://img.shields.io/github/stars/kelvin-lc/rex-files?style=social) - Live file tree sidebar that tracks your shell's working directory and opens files through Rex's native picker. ([demo](https://github.com/kelvin-lc/rex-files/blob/main/docs/demo.gif))
 - [rex-window-picker](https://github.com/KalleChen/rex-window-picker) ![Stars](https://img.shields.io/github/stars/KalleChen/rex-window-picker?style=social) - Searches tabs across sessions, listing each tab once, with an optional fzf picker, Vim keys, and pane previews. ([demo](https://github.com/KalleChen/rex-window-picker/blob/main/docs/fzf-picker.gif))
+- [rex-explorer](https://github.com/bingryan/rex-explorer) ![Stars](https://img.shields.io/github/stars/bingryan/rex-explorer?style=social) - Sidebar for switching Rex sessions and browsing projects, agents, files, and Git changes.
+- [rex-browser](https://github.com/weirdo-adam/rex-browser) ![Stars](https://img.shields.io/github/stars/weirdo-adam/rex-browser?style=social) - Opens the current directory in a Rex file browser pane and reveals local files in Finder.
+- [rexide](https://github.com/alexrlocke/rexide) ![Stars](https://img.shields.io/github/stars/alexrlocke/rexide?style=social) - Fuzzy file picker that opens files in editors or sends paths to shells and coding agents.
 - [rex-scout](https://github.com/JonnyWalker81/rex-scout) - Finds panes on any of your machines by number, title, or the text in them, with your most visited first. ([demo](https://github.com/JonnyWalker81/rex-scout/blob/main/docs/demo.gif))
 
 ## Previews and media
@@ -312,6 +332,7 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [RexStage](https://github.com/wuyuxiangX/rexstage) ![Stars](https://img.shields.io/github/stars/wuyuxiangX/rexstage?style=social) - Native macOS preview workspace beside Rex for localhost, Markdown, Mermaid, PDFs, before/after image diffs, video frames, and Tailscale mobile viewing. ([demo](https://github.com/wuyuxiangX/rexstage/blob/main/docs/hero.png))
 - [rexmd](https://github.com/jesusoterogomez/rexmd) ![Stars](https://img.shields.io/github/stars/jesusoterogomez/rexmd?style=social) - Markdown viewer that opens beside your pane on Cmd+click and follows your Rex theme.
 - [unyap](https://github.com/NMitchem/unyap) ![Stars](https://img.shields.io/github/stars/NMitchem/unyap?style=social) - Draws a long Markdown file as a small clickable page and explains each part in plain words through Claude Code.
+- [teletext](https://github.com/babarot/teletext) ![Stars](https://img.shields.io/github/stars/babarot/teletext?style=social) - Renders Markdown with inline diagrams and uses `rex open` for web links.
 
 ## Themes and appearance
 
@@ -323,6 +344,8 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [Catppuccin for Rex](https://github.com/Yahddyyp/rex) ![Stars](https://img.shields.io/github/stars/Yahddyyp/rex?style=social) - Provides all four Catppuccin palettes as importable Rex themes.
 - [rexbones.nvim](https://github.com/zchrysaylor/rexbones.nvim) ![Stars](https://img.shields.io/github/stars/zchrysaylor/rexbones.nvim?style=social) - Neovim colorschemes based on Rex palettes with optional theme syncing on macOS.
 - [Gallery Zero](https://github.com/BigCactusLabs/gallery-zero) ![Stars](https://img.shields.io/github/stars/BigCactusLabs/gallery-zero?style=social) - Fifty-six color themes after eight painters, with a floating Lua picker and `g0` CLI for per-pane, per-tab, and per-session themes.
+- [HexRex](https://github.com/d-daemon/HexRex) ![Stars](https://img.shields.io/github/stars/d-daemon/HexRex?style=social) - Previews color themes across the current Rex tab’s panes on macOS and includes a theme editor.
+- [CutiePro for Rex](https://github.com/ryanjayleyva/cutiepro.nvim/blob/main/extras/rex/cutiepro) - Importable dark pastel theme matching the CutiePro colorscheme for Neovim.
 
 ## Workflow utilities
 
@@ -377,6 +400,10 @@ A curated list of public tools, plugins, and integrations for Rex, the terminal 
 - [rex-gpu](https://github.com/superjackche/rex-gpu) ![Stars](https://img.shields.io/github/stars/superjackche/rex-gpu?style=social) - Live NVIDIA GPU, per-GPU process, and unified vLLM/SGLang/1CatRT inference telemetry HUD with 60 FPS Kitty Graphics charts.
 - [ReMynd](https://remyndai.com/cli/) - Lets Claude Code or Codex in a Rex pane find earlier error messages in your Mac’s recorded screen history.
 - [tsk](https://github.com/smarzban/tsk#add-to-rex) - Opens a shared task board beside the focused Rex pane and captures a new task with a keyboard shortcut.
+- [rex-extensions](https://github.com/luongnv89/rex-extensions) ![Stars](https://img.shields.io/github/stars/luongnv89/rex-extensions?style=social) - Adds GitHub and GitLab panels, Claude Code usage stats, tab labels, and themes to Rex.
+- [Rex Tutor](https://github.com/jaipandya/rex-tutor) ![Stars](https://img.shields.io/github/stars/jaipandya/rex-tutor?style=social) - Teaches Rex shortcuts and commands in a floating pane that checks your progress.
+- [rex-terminal-suggestions](https://github.com/ziishaned/rex-terminal-suggestions) ![Stars](https://img.shields.io/github/stars/ziishaned/rex-terminal-suggestions?style=social) - Shows command suggestions and zsh alias expansions as you type in a Rex tab.
+- [rex-telemetry](https://github.com/last9/rex-telemetry) ![Stars](https://img.shields.io/github/stars/last9/rex-telemetry?style=social) - Displays traces, logs, and profiles in Rex and shares selected spans with an agent in another pane.
 
 ## Frameworks
 
